@@ -9,3 +9,34 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/planificacion-estrategica/temario.md)
+
+## Parte 1 · El terreno: planificar en América Latina
+
+- [01. Qué es planificar](https://aaramirez.github.io/planificacion-estrategica/01-que-es-planificar.md)
+- [02. Inflación y tipo de cambio](https://aaramirez.github.io/planificacion-estrategica/02-inflacion-y-tipo-de-cambio.md)
+- [03. Política y regulación](https://aaramirez.github.io/planificacion-estrategica/03-politica-y-regulacion.md)
+- [04. Financiamiento e informalidad](https://aaramirez.github.io/planificacion-estrategica/04-financiamiento-e-informalidad.md)
+
+## Parte 2 · Quiénes somos y dónde estamos
+
+- [05. Propósito, misión y visión](https://aaramirez.github.io/planificacion-estrategica/05-proposito-mision-vision.md)
+- [06. PESTEL y cinco fuerzas](https://aaramirez.github.io/planificacion-estrategica/06-entorno-pestel-y-porter.md)
+- [07. Por dentro y el FODA](https://aaramirez.github.io/planificacion-estrategica/07-por-dentro-y-foda.md)
+
+## Parte 3 · Imaginar varios futuros
+
+- [08. Escenarios (el método Shell)](https://aaramirez.github.io/planificacion-estrategica/08-escenarios-shell.md)
+- [09. Prospectiva latinoamericana](https://aaramirez.github.io/planificacion-estrategica/09-prospectiva-latinoamericana.md)
+- [10. Océano azul y dónde jugar](https://aaramirez.github.io/planificacion-estrategica/10-oceano-azul-y-donde-jugar.md)
+
+## Parte 4 · De la estrategia a la gestión
+
+- [11. Balanced Scorecard y mapas](https://aaramirez.github.io/planificacion-estrategica/11-balanced-scorecard-y-mapas.md)
+- [12. Hoshin Kanri y OKR](https://aaramirez.github.io/planificacion-estrategica/12-hoshin-kanri-y-okr.md)
+- [13. Del plan al presupuesto](https://aaramirez.github.io/planificacion-estrategica/13-del-plan-al-presupuesto.md)
+
+## Parte 5 · Adaptarse, herramientas y tecnología
+
+- [14. Planificación adaptativa](https://aaramirez.github.io/planificacion-estrategica/14-planificacion-adaptativa.md)
+- [15. Tecnología y datos públicos](https://aaramirez.github.io/planificacion-estrategica/15-tecnologia-de-planificacion.md)
+- [16. IA para planificar](https://aaramirez.github.io/planificacion-estrategica/16-ia-para-planificar.md)

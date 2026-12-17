@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tecnología y datos públicos · Planificación estratégica en América Latina · Planificación estratégica en América Latina</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Cómo planifica su estrategia una empresa que opera en América Latina: el contexto regional (inflación, tipo de cambio, ciclos políticos y regulatorios, informalidad, financiamiento y costo de capital, empresas familiares, planes nacionales de desarrollo, integración y comercio) como hilo conductor; las metodologías para entender el entorno y la empresa (propósito, PESTEL, cinco fuerzas, cadena de valor, recursos y capacidades, FODA y sus límites); escenarios y prospectiva (el método Shell, Godet, Mojica, MICMAC y matriz de actores); océano azul; y su traducción en gestión con Balanced Scorecard, mapas estratégicos, Hoshin Kanri, OKR, presupuesto, portafolio de iniciativas y planificación adaptativa, con las herramientas, los datos públicos y la IA que lo sostienen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="tecnologia-de-planificacion">
+<header class="topbar"><a class="brand" href="index.html">Planificación <b>estratégica</b> en América Latina</a><span class="eyebrow">Curso visual e interactivo · Empresas</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 15 DE 16</span><h1>Tecnología de la planificación: hojas de cálculo, plataformas y datos públicos</h1><p class="lede">En diciembre de 2026, Daniela Ortiz abre la carpeta del presupuesto y encuentra siete versiones del mismo archivo, ninguna igual a las otras. Antes de empezar el plan 2027-2031 tiene que decidir con qué se va a hacer y de dónde van a salir los datos del entorno. Este capítulo recorre la caja de herramientas (hoja de cálculo, plataformas de planificación y de gestión de la estrategia), las fuentes públicas de datos de la región y cómo automatizar su actualización. Harás dos laboratorios y una práctica con la API del Banco Mundial.</p><p class="descargas"><a href="15-tecnologia-de-planificacion.md" download>Descargar en Markdown (.md)</a><a href="curso-completo.md" download>El curso completo (.md)</a></p></header>
+<section><div class="prose"><p>Es diciembre de 2026 y <b>Daniela Ortiz</b>, jefa de planificación estratégica de <b>Alimentos Ejemplo</b>, un fabricante ficticio de alimentos envasados, abre la carpeta del presupuesto de este año. Hay siete archivos: «presupuesto_final», «presupuesto_final_v2», «presupuesto_final_OK»… y uno llamado «ahora_sí». <b>Valeria Saavedra</b>, la directora financiera, le explica que el <b>tipo de cambio</b> (<i>exchange rate</i>) de 1.050 pesos por dólar aparece escrito a mano en varias hojas y que en una de las copias quedó el del año pasado. En enero Daniela empieza a coordinar el plan 2027-2031 y quiere llegar a la junta de marzo con otra cosa. Le pregunta a <b>Gabriela Ferreyra</b>, jefa de datos y gobierno del dato, y a <b>Tomás Quintero</b>, analista de inteligencia de negocios: «¿Con qué hacemos el plan, y de dónde sacamos los datos del entorno?».</p><p>Este capítulo responde esa pregunta sin vender nada. Las marcas que aparecen son ejemplos públicos del mercado, a diciembre de 2026, y nadie tiene que comprar nada para planificar bien. Todos los datos de la empresa son <b>sintéticos</b>.</p></div></section>
+<section><h2>La caja de herramientas: de la libreta al taller con máquinas</h2><div class="prose"><p>Un carpintero empieza con lápiz, libreta y serrucho. Después compra un banco de trabajo con herramientas eléctricas. Más adelante, si el negocio crece, monta un taller con máquinas que cortan la misma pieza cien veces igual. Ninguna de esas etapas diseña el mueble: el diseño sigue siendo del carpintero. La máquina solo hace que la pieza 100 salga como la pieza 1, y que alguien más pueda repetir el trabajo.</p></div><div class="analogia"><b>Imagínalo así</b><p>Del serrucho al taller con máquinas. La <b>hoja de cálculo</b> (<i>spreadsheet</i>) es la libreta y el serrucho: barata, a mano y sin límites. Un <b>tablero con datos conectados</b> es el banco de trabajo. Una <b>plataforma de planificación</b> es el taller con máquinas. Y una <b>plataforma de gestión de la estrategia</b> es el tablero de pedidos del taller: no corta madera, pero dice quién hace qué y para cuándo. Ninguna elige el mueble que se va a fabricar.</p></div><div class="prose"><p>Para planificar hay cuatro familias de herramientas. No compiten entre sí: casi siempre conviven.</p></div><figure class="fig fig-comparacion" id="15-diagrama-1"><div class="lienzo"><svg viewBox="0 0 420 446" role="img" aria-label="La caja de herramientas de la planificación, cuatro familias de arriba abajo, de la más simple a la más controlada. Hoja de cálculo: sirve para el primer modelo, las cuentas rápidas y los análisis sueltos; ejemplos, Excel, Hojas de cálculo de Google y LibreOffice Calc. Hoja de cálculo con datos conectados y tablero: datos que se actualizan solos y tableros para la revisión; ejemplos, Power Query con Power BI, Looker Studio y Metabase. Plataforma de planificación, EPM: varios escenarios, versiones, consolidación y permisos; ejemplos, Anaplan, Pigment, SAP Analytics Cloud y Oracle EPM. Plataforma de gestión de la estrategia: el mapa, los OKR y el seguimiento de las iniciativas; ejemplos, Cascade y WorkBoard, que compró a Quantive. Una flecha a la derecha indica más control, más costo y más montaje."><defs><marker id="p15d1-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/>
+</marker><marker id="p15d1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/>
+</marker><marker id="p15d1-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/>
+</marker><marker id="p15d1-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/>
+</marker></defs><rect x="8" y="8" width="370" height="100" rx="8" class="caja"/>
+<text x="20" y="30" text-anchor="start" class="t t-b">Hoja de cálculo</text>
+<text x="20" y="48" text-anchor="start" class="t t-s">Sirve para: el primer modelo, las cuentas rápidas</text>
+<text x="20" y="62" text-anchor="start" class="t t-s">y los análisis sueltos.</text>
+<text x="20" y="80" text-anchor="start" class="t t-s t-m">Ejemplos: Excel, Hojas de cálculo de Google,</text>
+<text x="20" y="94" text-anchor="start" class="t t-s t-m">LibreOffice Calc.</text>
+<rect x="8" y="118" width="370" height="100" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="140" text-anchor="start" class="t t-b">Hoja de cálculo con datos conectados y tablero</text>
+<text x="20" y="158" text-anchor="start" class="t t-s">Sirve para: datos que se actualizan solos y</text>
+<text x="20" y="172" text-anchor="start" class="t t-s">tableros para la revisión.</text>
+<text x="20" y="190" text-anchor="start" class="t t-s t-m">Ejemplos: Power Query con Power BI, Looker Studio,</text>
+<text x="20" y="204" text-anchor="start" class="t t-s t-m">Metabase.</text>
+<rect x="8" y="228" width="370" height="100" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="20" y="250" text-anchor="start" class="t t-b">Plataforma de planificación (EPM)</text>
+<text x="20" y="268" text-anchor="start" class="t t-s">Sirve para: varios escenarios, versiones,</text>
+<text x="20" y="282" text-anchor="start" class="t t-s">consolidación y permisos.</text>
+<text x="20" y="300" text-anchor="start" class="t t-s t-m">Ejemplos: Anaplan, Pigment, SAP Analytics Cloud,</text>
+<text x="20" y="314" text-anchor="start" class="t t-s t-m">Oracle EPM.</text>
+<rect x="8" y="338" width="370" height="100" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="20" y="360" text-anchor="start" class="t t-b">Plataforma de gestión de la estrategia</text>
+<text x="20" y="378" text-anchor="start" class="t t-s">Sirve para: el mapa, los OKR y el seguimiento</text>
+<text x="20" y="392" text-anchor="start" class="t t-s">de las iniciativas.</text>
+<text x="20" y="410" text-anchor="start" class="t t-s t-m">Ejemplos: Cascade, WorkBoard (que compró a</text>
+<text x="20" y="424" text-anchor="start" class="t t-s t-m">Quantive).</text>
+<line x1="396" y1="14" x2="396" y2="432" class="ln" style="stroke:var(--muted);stroke-width:2" marker-end="url(#p15d1-m)"/>
+<text x="409" y="219.0" text-anchor="middle" class="t t-s t-m" style="transform:rotate(-90deg);transform-box:fill-box;transform-origin:center">Más control, más costo, más montaje</text>
+</svg></div><figcaption><b>La caja de herramientas de la planificación.</b> Cuatro familias de arriba abajo, de la más simple a la más controlada: la hoja de cálculo; la hoja con datos conectados y tablero; la plataforma de planificación (<b>EPM</b>, <i>Enterprise Performance Management</i>, gestión del desempeño empresarial); y la plataforma de gestión de la estrategia, que lleva los <b>OKR</b> (<i>Objectives and Key Results</i>, objetivos y resultados clave). Cada recuadro dice para qué sirve y da ejemplos del mercado. La flecha de la derecha recuerda que más control cuesta más dinero y más tiempo de montaje.</figcaption></figure><div class="prose"><ul><li>La hoja de cálculo sirve para el primer modelo y para las cuentas rápidas.</li><li>La <b>hoja con datos conectados y tablero</b> suma una conexión que baja los datos sola y un tablero para mostrarlos. Ejemplos: Power Query (la conexión que trae datos a Excel) con Power BI (el tablero de Microsoft), Looker Studio (el de Google) o Metabase (uno de código abierto). Un <b>tablero de BI</b> (<i>Business Intelligence</i>, inteligencia de negocios) es una pantalla con gráficos y semáforos que se alimenta de las fuentes.</li><li>La <b>plataforma de planificación</b> guarda los supuestos en un solo lugar, calcula varios escenarios a la vez y lleva el historial de versiones.</li><li>La <b>plataforma de gestión de la estrategia</b> lleva los objetivos, los OKR y las iniciativas, con dueños y fechas. No hace el presupuesto.</li></ul><p>Para elegir hay una pregunta más útil que «cuál es la mejor»: <b>¿qué problema tenemos hoy?</b> Si el problema son siete versiones del mismo archivo, la solución es disciplina antes que software. Si el problema es que el plan de cinco años y el presupuesto de cada área se calculan en archivos que nunca se hablan, entonces ya se justifica mirar una plataforma. El laboratorio 2 de este capítulo te deja probar esa elección con tus propios pesos.</p></div></section>
+<section><h2>La hoja de cálculo: rápida, flexible y frágil, con buenas prácticas para que un modelo de planificación no se rompa</h2><div class="prose"><p>La hoja de cálculo ganó por buenas razones: todos la saben usar, se arma en una tarde y deja probar una idea sin pedirle permiso a nadie. Su defecto es el mismo que su virtud. Como no obliga a nada, nada impide que un número quede pegado donde debía haber una fórmula.</p><p>No es un temor teórico. El investigador Raymond Panko, de la Universidad de Hawái, reunió las auditorías que se han hecho de hojas de cálculo reales. En las cinco con mejor método, que revisaron 55 hojas, encontraron errores importantes en el 91 % de ellas; en un conjunto más amplio de nueve estudios, con 163 hojas, en el 84 % (fuente: <a href="https://panko.com/ssr/Audits.html" target="_blank" rel="noopener">Panko, «Audits of Operational Spreadsheets»</a>). Además, en experimentos las personas que buscaban errores en una hoja encontraban solo cerca del 60 %. Revisar a ojo no alcanza.</p><p>Hay un caso famoso. En 2013, tres investigadores de la Universidad de Massachusetts Amherst mostraron que un cálculo de dos economistas muy citados sobre deuda pública y crecimiento tenía un error de hoja de cálculo. Los autores reconocieron que un error de codificación en Excel dejó fuera los datos de cinco países (fuente: <a href="https://foreignpolicy.com/2013/05/09/reinhart-and-rogoff-issue-correction/" target="_blank" rel="noopener">Foreign Policy, «Reinhart and Rogoff issue correction»</a>). La lección no es burlarse de nadie: es que un rango que se queda corto puede mover una conclusión que se cita en discusiones de política.</p><p>Los errores de los modelos de planificación son casi siempre de los mismos cinco tipos, y el laboratorio 1 los esconde en una hoja del plan de Alimentos Ejemplo:</p><ol class="steps"><li><span><b>Un supuesto escondido en el medio</b>: la inflación está escrita dentro de una fórmula en vez de venir de la celda de supuestos.</span></li><li><span><b>Un número pegado</b>: alguien copió el valor de una celda donde debía ir la fórmula.</span></li><li><span><b>Un rango mal copiado</b>: el total suma de la columna B a la E y deja fuera la F.</span></li><li><span><b>Monedas mezcladas</b>: se restan pesos y dólares sin pasar por el tipo de cambio.</span></li><li><span><b>Una referencia corrida</b>: al copiar la fórmula hacia la derecha, una referencia quedó apuntando a la columna de al lado.</span></li></ol></div><div class="lab" id="15-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Hoja de cálculo frágil: encuentra los cinco errores</h3></div><p class="hint">Tienes el modelo del plan 2027-2031 de Alimentos Ejemplo en una hoja (supuestos arriba, cálculos en el medio, EBITDA abajo) y cinco errores escondidos. Toca una celda para ver su fórmula en la barra, y si crees que tiene un error, pulsa «Esta celda tiene un error». Mueve los dos deslizadores (inflación y tipo de cambio) y mira qué celdas de cálculo cambian de color y cuáles no. Al corregir cada error, el laboratorio te dice cuánto movía el total de EBITDA acumulado. Los errores se compensan entre sí en parte: por eso nadie los ve mirando solo el total.</p><style>
+[id="15-lab-1"] [hidden]{display:none!important}
+[id="15-lab-1"] .pe15l1-ctl{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));border:1px solid var(--line);border-radius:10px;background:var(--card);padding:12px;min-width:0}
+[id="15-lab-1"] .pe15l1-ctl label{display:grid;gap:4px;font:600 .88rem var(--f-display);color:var(--ink)}
+[id="15-lab-1"] .pe15l1-ctl input[type=range]{width:100%;min-height:32px;accent-color:var(--accent)}
+[id="15-lab-1"] .pe15l1-base{margin:0;font-size:.84rem;color:var(--muted)}
+[id="15-lab-1"] .pe15l1-hoja{display:grid;grid-template-columns:minmax(0,1.25fr) repeat(5,minmax(0,1fr));gap:2px;border:1px solid var(--line);border-radius:10px;background:var(--line);overflow:hidden;width:100%;max-width:640px}
+[id="15-lab-1"] .pe15l1-h,[id="15-lab-1"] .pe15l1-e{background:var(--paper);font:700 .68rem var(--f-display);color:var(--muted);padding:6px 3px;display:flex;align-items:center;min-width:0;overflow-wrap:anywhere}
+[id="15-lab-1"] .pe15l1-h{justify-content:center}
+[id="15-lab-1"] .pe15l1-e.sec{grid-column:1/-1;background:var(--accent-soft);color:var(--accent);letter-spacing:.06em;text-transform:uppercase;font-size:.64rem}
+[id="15-lab-1"] .pe15l1-c{min-height:38px;min-width:0;padding:2px 1px;border:0;border-radius:0;background:var(--card);color:var(--ink);font:500 .7rem var(--f-mono);text-align:center;cursor:pointer;overflow:hidden}
+[id="15-lab-1"] .pe15l1-c.ent{color:var(--accent)}
+[id="15-lab-1"] .pe15l1-c.mov{background:var(--accent-soft)}
+[id="15-lab-1"] .pe15l1-c.sel{outline:2.5px solid var(--ink);outline-offset:-2.5px}
+[id="15-lab-1"] .pe15l1-c.ok{background:var(--good-soft)}
+[id="15-lab-1"] .pe15l1-c:focus-visible{outline:2.5px solid var(--accent);outline-offset:-2.5px}
+[id="15-lab-1"] .pe15l1-barra{border:1px solid var(--line);border-radius:8px;background:var(--card);padding:10px 12px;display:grid;gap:8px;min-width:0}
+[id="15-lab-1"] .pe15l1-form{font:500 .86rem var(--f-mono);color:var(--ink);overflow-wrap:anywhere}
+[id="15-lab-1"] .pe15l1-acc{display:flex;flex-wrap:wrap;gap:8px}
+[id="15-lab-1"] .pe15l1-acc button{min-height:44px;padding:6px 12px}
+[id="15-lab-1"] .pe15l1-tot{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline}
+[id="15-lab-1"] .pe15l1-tot b{font:700 1.15rem var(--f-display)}
+[id="15-lab-1"] .pe15l1-tot span{color:var(--muted);font-size:.88rem}
+[id="15-lab-1"] .pe15l1-lista{margin:0;padding-left:1.1rem;font-size:.88rem}
+[id="15-lab-1"] .pe15l1-lista li{margin:2px 0}
+[id="15-lab-1"] .pe15l1-t{font:700 .74rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+</style>
+
+<div class="pe15l1-ctl" role="group" aria-label="Supuestos del modelo">
+  <label><span>Inflación de todos los años: <b id="pe15l1-vi">+0,0 pp</b></span>
+    <input type="range" id="pe15l1-si" min="0" max="8" step="0.5" value="0" aria-label="Puntos porcentuales que se suman a la inflación de cada año"></label>
+  <label><span>Devaluación adicional del tipo de cambio: <b id="pe15l1-vt">+0 %</b></span>
+    <input type="range" id="pe15l1-st" min="0" max="30" step="1" value="0" aria-label="Porcentaje adicional que sube el tipo de cambio de cada año"></label>
+</div>
+<p class="pe15l1-base">Base 2026 (datos fijos): ingresos 100,0 · costos variables 34,8 · costos fijos 29,0 (miles de millones de pesos) · costos en dólares 16,2 (US$ millones). Las celdas en azul son datos que se escriben; las demás deberían ser fórmulas.</p>
+
+<div class="pe15l1-hoja" id="pe15l1-hoja" role="group" aria-label="Hoja de cálculo del modelo de planificación 2027 a 2031"></div>
+
+<div class="pe15l1-barra">
+  <p class="pe15l1-t">Barra de fórmulas</p>
+  <div class="pe15l1-form" id="pe15l1-form" aria-live="polite">Toca una celda para ver su fórmula.</div>
+  <div class="pe15l1-acc">
+    <button type="button" id="pe15l1-err" disabled>Esta celda tiene un error</button>
+    <button type="button" id="pe15l1-rst">Empezar de nuevo</button>
+  </div>
+</div>
+
+<div class="pe15l1-barra">
+  <div class="pe15l1-tot"><b id="pe15l1-t1"></b><span>EBITDA acumulado 2027 a 2031 que muestra la hoja</span></div>
+  <div class="pe15l1-tot"><b id="pe15l1-t2"></b><span>con los cinco errores corregidos</span></div>
+  <p class="pe15l1-t">Errores encontrados: <span id="pe15l1-n">0 de 5</span></p>
+  <ul class="pe15l1-lista" id="pe15l1-lista"><li>Todavía ninguno.</li></ul>
+</div>
+
+<div class="readout texto" aria-live="polite" id="pe15l1-out"><span></span></div></div><div class="prose"><p>Con el laboratorio hecho, el patrón se resume en un método para encontrarlos y en reglas para no cometerlos. Para encontrarlos: mover un supuesto y mirar qué no se mueve; comparar cada fórmula con la de su vecina; y revisar que el total coincida con la suma de las partes. Para no cometerlos:</p><ul><li><b>Separa en tres hojas</b>: supuestos, cálculos y resultados. Cada número que se puede discutir vive una sola vez en la hoja de supuestos.</li><li><b>Ningún número escrito dentro de una fórmula</b> (salvo el 1 y el 100). Si hay un 6 %, tiene que ser una celda con nombre.</li><li><b>La misma fórmula en toda la fila</b>, para que una distinta salte a la vista.</li><li><b>Colores con significado</b>: azul para lo que se escribe, negro para lo que se calcula.</li><li><b>Una pestaña de control</b> con versión, fecha, quién cambió qué y por qué, y el archivo con la fecha en el nombre, en lugar de «final_v7».</li><li><b>Verificaciones</b>: celdas que comparan el total con la suma de las partes y avisan si no coinciden.</li></ul></div><figure class="fig fig-esquema" id="15-diagrama-2"><div class="lienzo"><svg viewBox="0 0 420 378" role="img" aria-label="Anatomía de un modelo de planificación en hoja de cálculo. Tres hojas encadenadas de arriba abajo. Hoja 1, Supuestos: cada número que se puede discutir, escrito una sola vez, como la inflación, el tipo de cambio y el volumen; las celdas de entrada van en azul. Hoja 2, Cálculos: solo fórmulas, ningún número escrito a mano, y la misma fórmula en toda la fila. Hoja 3, Resultados: ingresos, costos y EBITDA por año y por escenario; el total debe coincidir con la suma de las partes. Aparte, la pestaña de control con la versión, la fecha y quién cambió qué y por qué."><defs><marker id="p15d2-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/>
+</marker><marker id="p15d2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/>
+</marker><marker id="p15d2-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/>
+</marker><marker id="p15d2-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/>
+</marker></defs><rect x="8" y="8" width="404" height="86" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="30" text-anchor="start" class="t t-b">Hoja 1: Supuestos</text>
+<text x="20" y="48" text-anchor="start" class="t t-s">Cada número que se puede discutir, escrito</text>
+<text x="20" y="62" text-anchor="start" class="t t-s">una sola vez: inflación, tipo de cambio, volumen.</text>
+<text x="20" y="82" text-anchor="start" class="t t-s t-m">Regla: celdas de entrada en azul</text>
+<line x1="210" y1="95" x2="210" y2="109" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d2-m)"/>
+<rect x="8" y="110" width="404" height="72" rx="8" class="caja"/>
+<text x="20" y="132" text-anchor="start" class="t t-b">Hoja 2: Cálculos</text>
+<text x="20" y="150" text-anchor="start" class="t t-s">Solo fórmulas. Ningún número escrito a mano.</text>
+<text x="20" y="170" text-anchor="start" class="t t-s t-m">Regla: la misma fórmula en toda la fila</text>
+<line x1="210" y1="183" x2="210" y2="197" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d2-m)"/>
+<rect x="8" y="198" width="404" height="72" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="20" y="220" text-anchor="start" class="t t-b">Hoja 3: Resultados</text>
+<text x="20" y="238" text-anchor="start" class="t t-s">Ingresos, costos y EBITDA por año y por escenario.</text>
+<text x="20" y="258" text-anchor="start" class="t t-s t-m">Regla: el total debe coincidir con la suma de las partes</text>
+<line x1="210" y1="271" x2="210" y2="285" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d2-m)"/>
+<rect x="8" y="290" width="404" height="76" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6;stroke-dasharray:5 4"/>
+<text x="20" y="312" text-anchor="start" class="t t-b">Pestaña de control</text>
+<text x="20" y="330" text-anchor="start" class="t t-s">Versión, fecha, quién cambió qué y por qué.</text>
+<text x="20" y="344" text-anchor="start" class="t t-s">El archivo se nombra con la fecha.</text>
+</svg></div><figcaption><b>Anatomía de un modelo de planificación en hoja de cálculo.</b> Tres hojas encadenadas de arriba abajo: Supuestos (celdas de entrada, cada número una sola vez), Cálculos (solo fórmulas, la misma en toda la fila) y Resultados (ingresos, costos y EBITDA, <i>Earnings Before Interest, Taxes, Depreciation and Amortization</i>, el resultado antes de intereses, impuestos, depreciación y amortización, por año y por escenario). A la derecha, la regla de cada hoja. Abajo, la pestaña de control con la versión, la fecha y los cambios.</figcaption></figure><div class="prose"><p>Una hoja bien armada es una herramienta de planificación respetable. El capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/13-del-plan-al-presupuesto.html" target="_blank" rel="noopener">13</a> arma el presupuesto 2027 con tres casos en una hoja así: el caso base da un EBITDA de US$21,78 millones. Un modelo así, con cuatro o cinco supuestos, no necesita una plataforma. El problema empieza cuando los supuestos son cientos, los usuarios son decenas y todos tocan el mismo archivo.</p></div></section>
+<section><h2>Plataformas de planificación (EPM y planificación por inductores): Anaplan, Pigment, SAP Analytics Cloud y Oracle EPM como ejemplos</h2><div class="prose"><p>Una <b>plataforma de planificación</b> reemplaza el archivo por una aplicación en la nube en la que los supuestos y las fórmulas viven una sola vez y todos trabajan sobre ellos. A este tipo de herramientas se las agrupa bajo la sigla EPM: planificar, presupuestar, pronosticar, consolidar los resultados y cerrar el periodo contable.</p><p>Lo característico de estas plataformas es la <b>planificación por inductores</b> (<i>driver-based planning</i>). Un <b>inductor</b> (<i>driver</i>) es una variable que mueve los resultados: el volumen, el precio, el tipo de cambio, la inflación. En lugar de escribir el resultado de cada área («ventas del año: 105 millones»), se escriben los inductores y se deja que las fórmulas calculen el resultado. Es lo que hace el modelo del capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/13-del-plan-al-presupuesto.html" target="_blank" rel="noopener">13</a>: cambias la inflación o el tipo de cambio y se recalcula todo el presupuesto.</p></div><figure class="fig fig-esquema" id="15-diagrama-3"><div class="lienzo"><svg viewBox="0 0 420 330" role="img" aria-label="Planificación por inductores. A la izquierda, los inductores que se mueven: volumen, precio, tipo de cambio e inflación. En el centro, las fórmulas que los conectan, que viven una sola vez. A la derecha, lo que se calcula: ingresos, costos, EBITDA y caja. Abajo, la idea del escenario: se cambia un inductor, todo se recalcula y la versión queda guardada para compararla con las demás."><defs><marker id="p15d3-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/>
+</marker><marker id="p15d3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/>
+</marker><marker id="p15d3-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/>
+</marker><marker id="p15d3-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/>
+</marker></defs><text x="64" y="20" text-anchor="middle" class="t t-b">Inductores</text>
+<text x="210" y="20" text-anchor="middle" class="t t-b">Modelo</text>
+<text x="356" y="20" text-anchor="middle" class="t t-b">Resultados</text>
+<rect x="8" y="32" width="112" height="40" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="64" y="57" text-anchor="middle" class="t">Volumen</text>
+<rect x="300" y="32" width="112" height="40" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="356" y="57" text-anchor="middle" class="t">Ingresos</text>
+<line x1="122" y1="52" x2="152" y2="100.0" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d3-m)"/>
+<line x1="268" y1="100.0" x2="298" y2="52" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d3-m)"/>
+<rect x="8" y="82" width="112" height="40" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="64" y="107" text-anchor="middle" class="t">Precio</text>
+<rect x="300" y="82" width="112" height="40" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="356" y="107" text-anchor="middle" class="t">Costos</text>
+<line x1="122" y1="102" x2="152" y2="118.0" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d3-m)"/>
+<line x1="268" y1="118.0" x2="298" y2="102" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d3-m)"/>
+<rect x="8" y="132" width="112" height="40" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="64" y="157" text-anchor="middle" class="t">Tipo de cambio</text>
+<rect x="300" y="132" width="112" height="40" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="356" y="157" text-anchor="middle" class="t">EBITDA</text>
+<line x1="122" y1="152" x2="152" y2="136.0" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d3-m)"/>
+<line x1="268" y1="136.0" x2="298" y2="152" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d3-m)"/>
+<rect x="8" y="182" width="112" height="40" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="64" y="207" text-anchor="middle" class="t">Inflación</text>
+<rect x="300" y="182" width="112" height="40" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="356" y="207" text-anchor="middle" class="t">Caja</text>
+<line x1="122" y1="202" x2="152" y2="154.0" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d3-m)"/>
+<line x1="268" y1="154.0" x2="298" y2="202" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d3-m)"/>
+<rect x="154" y="32" width="112" height="190" rx="8" class="caja"/>
+<text x="210" y="112" text-anchor="middle" class="t t-b">Fórmulas que</text>
+<text x="210" y="130" text-anchor="middle" class="t t-b">los conectan</text>
+<text x="210" y="160" text-anchor="middle" class="t t-s t-m">Viven una</text>
+<text x="210" y="175" text-anchor="middle" class="t t-s t-m">sola vez</text>
+<rect x="8" y="240" width="404" height="76" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="20" y="262" text-anchor="start" class="t t-b">Escenario</text>
+<text x="20" y="280" text-anchor="start" class="t t-s">Cambias un inductor y todo se recalcula;</text>
+<text x="20" y="294" text-anchor="start" class="t t-s">la versión queda guardada para compararla.</text>
+</svg></div><figcaption><b>Planificación por inductores.</b> A la izquierda, los inductores que se mueven: volumen, precio, tipo de cambio e inflación. En el centro, las fórmulas que los conectan, que viven una sola vez. A la derecha, lo que se calcula: ingresos, costos, EBITDA y caja. Abajo, la idea del escenario: se cambia un inductor, todo se recalcula y la versión queda guardada para compararla con las demás.</figcaption></figure><div class="prose"><p>Entre los ejemplos públicos del mercado, a diciembre de 2026, están <b>Anaplan</b>, que se presenta como una plataforma de planificación de escenarios con inteligencia artificial (<a href="https://www.anaplan.com/platform/" target="_blank" rel="noopener">sitio de Anaplan</a>); <b>Pigment</b>, que se describe como una plataforma de planificación empresarial integrada y de EPM (<a href="https://www.pigment.com/platform" target="_blank" rel="noopener">sitio de Pigment</a>); <b>SAP Analytics Cloud</b>, de SAP; y <b>Oracle Fusion Cloud EPM</b>, que Oracle ofrece para planificación, cierre financiero e informes (<a href="https://www.oracle.com/performance-management/" target="_blank" rel="noopener">sitio de Oracle</a>). Hay muchas más, y los nombres y paquetes cambian rápido. Todas prometen cosas parecidas, y vale la pena saber qué se gana de verdad:</p><ul><li><b>Un solo modelo para todos</b>: dos áreas no pueden planificar con tipos de cambio distintos sin que se note.</li><li><b>Escenarios y versiones</b>: guardar «caso base», «bajo» y «estrés» y compararlos lado a lado, sin copiar archivos.</li><li><b>Permisos y trazabilidad</b>: quién puede cambiar qué y quién lo cambió.</li><li><b>Conexión con los sistemas</b> que llevan los datos reales (el <b>ERP</b>, <i>Enterprise Resource Planning</i>, planificación de recursos empresariales, y el <b>CRM</b>, <i>Customer Relationship Management</i>, gestión de la relación con clientes), para comparar plan contra real.</li></ul><p>Y hay costos que no salen en el folleto: la licencia, el tiempo de montaje, la persona que mantiene el modelo y el riesgo de que quede en manos de una sola. Para una empresa de 1.000 empleados con un plan a cinco años y un presupuesto anual, la mejor primera pregunta no es «¿cuál compramos?», sino «¿qué parte del problema ya está resuelta con una hoja bien hecha y datos conectados?».</p></div><div class="lab" id="15-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Matriz de decisión: ¿qué familia de herramientas conviene?</h3></div><p class="hint">Cuatro familias de herramientas y cinco criterios: costo, escenarios, integración, gobierno y facilidad de uso. Elige un perfil de empresa o mueve a mano el peso de cada criterio (de 0 a 10). Las barras muestran cómo se ordenan las familias y el texto te dice si la ventaja del primero es clara o es casi un empate. Los puntajes son una lectura de este curso, no una medición: cámbialos en tu cabeza y mira si el orden resiste.</p><style>
+[id="15-lab-2"] [hidden]{display:none!important}
+[id="15-lab-2"] .pe15l2-perf{display:flex;flex-wrap:wrap;gap:6px}
+[id="15-lab-2"] .pe15l2-perf button{min-height:44px;padding:6px 12px}
+[id="15-lab-2"] .pe15l2-ctl{display:grid;gap:8px 18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));border:1px solid var(--line);border-radius:10px;background:var(--card);padding:12px;min-width:0}
+[id="15-lab-2"] .pe15l2-ctl label{display:grid;gap:2px;font:600 .86rem var(--f-display);color:var(--ink);min-width:0}
+[id="15-lab-2"] .pe15l2-ctl input[type=range]{width:100%;min-height:30px;accent-color:var(--accent)}
+[id="15-lab-2"] .pe15l2-rank{display:grid;gap:8px}
+[id="15-lab-2"] .pe15l2-f{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px 10px;display:grid;gap:4px;min-width:0}
+[id="15-lab-2"] .pe15l2-f.top{border-color:var(--good);box-shadow:inset 0 0 0 1px var(--good)}
+[id="15-lab-2"] .pe15l2-nom{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font:700 .9rem var(--f-display);flex-wrap:wrap}
+[id="15-lab-2"] .pe15l2-nom span{font:700 1rem var(--f-mono);color:var(--accent)}
+[id="15-lab-2"] .pe15l2-bar{height:14px;border-radius:4px;background:var(--paper);overflow:hidden}
+[id="15-lab-2"] .pe15l2-bar i{display:block;height:100%;background:var(--accent);border-radius:4px}
+[id="15-lab-2"] .pe15l2-f.top .pe15l2-bar i{background:var(--good)}
+[id="15-lab-2"] .pe15l2-sub{font-size:.8rem;color:var(--muted);overflow-wrap:anywhere}
+[id="15-lab-2"] .pe15l2-ayuda{font-size:.84rem;color:var(--muted);margin:0}
+</style>
+
+<div class="pe15l2-perf" role="group" aria-label="Perfiles de empresa">
+  <button type="button" data-p="hoy" aria-pressed="true">Alimentos Ejemplo hoy</button>
+  <button type="button" data-p="esc" aria-pressed="false">Quiere más escenarios</button>
+  <button type="button" data-p="min" aria-pressed="false">Presupuesto mínimo</button>
+  <button type="button" data-p="gob" aria-pressed="false">Muchas áreas, mucho control</button>
+</div>
+
+<div class="pe15l2-ctl" role="group" aria-label="Peso de cada criterio, de 0 a 10">
+  <label><span>Costo bajo: <b id="pe15l2-v0"></b></span><input type="range" id="pe15l2-w0" min="0" max="10" step="1" aria-label="Peso del costo bajo"></label>
+  <label><span>Escenarios y versiones: <b id="pe15l2-v1"></b></span><input type="range" id="pe15l2-w1" min="0" max="10" step="1" aria-label="Peso de los escenarios"></label>
+  <label><span>Integración con otros sistemas: <b id="pe15l2-v2"></b></span><input type="range" id="pe15l2-w2" min="0" max="10" step="1" aria-label="Peso de la integración"></label>
+  <label><span>Gobierno (permisos, auditoría): <b id="pe15l2-v3"></b></span><input type="range" id="pe15l2-w3" min="0" max="10" step="1" aria-label="Peso del gobierno"></label>
+  <label><span>Facilidad de uso: <b id="pe15l2-v4"></b></span><input type="range" id="pe15l2-w4" min="0" max="10" step="1" aria-label="Peso de la facilidad de uso"></label>
+</div>
+
+<div class="pe15l2-rank" id="pe15l2-rank" aria-label="Ranking de las familias de herramientas"></div>
+<p class="pe15l2-ayuda">Los puntajes (1 a 5) son una lectura de este curso para una empresa mediana, no una medición: 5 es lo mejor en ese criterio, también en costo (5 = más barato). Cámbialos con tu criterio moviendo los pesos.</p>
+<div class="readout texto" aria-live="polite" id="pe15l2-out"><span></span></div></div></section>
+<section><h2>Plataformas de gestión de la estrategia: mapas, OKR y seguimiento de iniciativas, con ejemplos como Cascade y Quantive</h2><div class="prose"><p>La otra familia no calcula el presupuesto: sigue la estrategia. Esta tecnología le da un dueño, una fecha y un estado a cada objetivo, cada OKR y cada iniciativa. Es lo que usa Camila Rojas, gerente de control de gestión, cuando quiere saber, sin pedir seis archivos, cuáles de las doce iniciativas del portafolio van atrasadas.</p><p>Lo que suelen ofrecer: dibujar el <b>mapa estratégico</b> (<i>strategy map</i>) y el <b>cuadro de mando integral</b> (<i>Balanced Scorecard</i>, BSC) que verás en el capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/11-balanced-scorecard-y-mapas.html" target="_blank" rel="noopener">11</a>; alinear los OKR de la empresa con los de las áreas (capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/12-hoshin-kanri-y-okr.html" target="_blank" rel="noopener">12</a>); registrar el avance de las iniciativas; y armar el informe de la revisión trimestral (capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/14-planificacion-adaptativa.html" target="_blank" rel="noopener">14</a>). Ejemplos del mercado: <b>Cascade</b>, que se presenta como una plataforma para llevar la estrategia, la transformación y el desempeño del negocio (<a href="https://www.cascade.app/" target="_blank" rel="noopener">sitio de Cascade</a>), y <b>WorkBoard</b>, que en mayo de 2025 compró a <b>Quantive</b> (antes Gtmhub), otro producto del mismo tipo.</p><p>Ese último dato importa más por lo que enseña que por la marca. Microsoft anunció que su producto Viva Goals, para OKR, dejó de estar disponible el 31 de diciembre de 2025 (<a href="https://learn.microsoft.com/en-us/viva/goals/goals-retirement-faq" target="_blank" rel="noopener">anuncio de Microsoft</a>). Quantive pasó a ser parte de otra empresa. En 2025, dos de los nombres más citados de esta familia cambiaron. <b>Una herramienta de estrategia puede desaparecer o fusionarse</b>, y por eso lo que importa es que tus objetivos y tus iniciativas se puedan <b>exportar</b>: si salen en una hoja de cálculo, el cambio de herramienta es una molestia y no una pérdida.</p><p>Dos advertencias más:</p><ul><li><b>No sustituye a la conversación.</b> Una plataforma con 200 OKR cargados no dice si son los correctos. Qué objetivos poner es asunto de los capítulos 11 y 12 y del curso <a href="https://aaramirez.github.io/definicion-de-objetivos/temario.html" target="_blank" rel="noopener">«Definir objetivos»</a>; aquí solo se ve dónde se guardan.</li><li><b>Software libre de la prospectiva.</b> El LIPSOR, el laboratorio de Michel Godet en el Conservatorio Nacional de Artes y Oficios de París, ofrece sus programas MICMAC y MACTOR, para el análisis estructural y de actores, de descarga gratuita (comprueba en su página vigente las condiciones de uso; el capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/09-prospectiva-latinoamericana.html" target="_blank" rel="noopener">9</a> explica los métodos, y Godet los presenta en <a href="https://archivo.cepal.org/pdfs/GuiaProspectiva/Godet2007.pdf" target="_blank" rel="noopener"><i>Prospectiva estratégica: problemas y métodos</i></a>, Cuaderno n.º 20 del LIPSOR, 2007). Para un análisis puntual no hace falta comprar nada.</li></ul></div></section>
+<section><h2>Los datos del entorno: bancos centrales, CEPAL, Banco Mundial, FMI, la OIT, institutos de estadística y observatorios, y cómo citarlos</h2><div class="prose"><p>Un plan a cinco años necesita números del entorno: la inflación esperada, el crecimiento de la economía, el tipo de cambio, el desempleo, la informalidad. Son los supuestos del capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/02-inflacion-y-tipo-de-cambio.html" target="_blank" rel="noopener">2</a>, y hay que sacarlos de alguna parte. Casi todo lo que hace falta es público y gratuito.</p><p>Esta es una lista corta de dónde buscar, con lo que ofrece cada fuente:</p><div class="tbl"><table><thead><tr><th>Fuente</th><th>Qué ofrece</th></tr></thead><tbody><tr><td><b>Banco central</b> de tu país</td><td>Tipo de cambio, tasa de política, inflación y proyecciones propias; casi todos tienen sección de estadísticas y calendario de publicaciones.</td></tr><tr><td><b>Instituto nacional de estadística</b></td><td>Inflación (índice de precios al consumidor), producto interno bruto (PIB), empleo y encuestas de hogares.</td></tr><tr><td><b>CEPAL</b> (Comisión Económica para América Latina y el Caribe)</td><td>Base de datos CEPALSTAT con series comparables de la región, y el Observatorio Regional de Planificación para el Desarrollo, que reúne los planes nacionales.</td></tr><tr><td><b>Banco Mundial</b></td><td>Indicadores del desarrollo (<i>World Development Indicators</i>) de muchas economías, con una interfaz de programación de aplicaciones (<b>API</b>, <i>Application Programming Interface</i>) pública.</td></tr><tr><td><b>FMI</b> (Fondo Monetario Internacional)</td><td><i>World Economic Outlook</i> (WEO, Perspectivas de la economía mundial) con proyecciones por país.</td></tr><tr><td><b>OIT</b> (Organización Internacional del Trabajo)</td><td>ILOSTAT, con estadísticas laborales: empleo, desempleo e informalidad.</td></tr></tbody></table></div><p>Los enlaces de las que se pueden abrir están en «Para saber más». Algunas de estas páginas bloquean a veces los accesos automáticos pero se abren sin problema en tu navegador.</p><p><b>Cómo citar.</b> Un supuesto sin fuente es una opinión. La forma corta que sirve en un plan es: organismo, nombre de la serie, código del indicador si lo tiene, año, fecha en que lo bajaste y enlace. Por ejemplo: «Banco Mundial, <i>World Development Indicators</i>, crecimiento anual del PIB (NY.GDP.MKTP.KD.ZG), consultado el 17 de diciembre de 2026». La fecha de consulta importa más de lo que parece, como se ve en la sección siguiente.</p></div><div class="caso"><b>Un caso real</b><p><b>Un operador de alimentos de la región</b> armó el supuesto de crecimiento del consumo con una cifra que alguien «recordaba» de una reunión. Cuando la junta pidió la fuente, nadie pudo mostrarla y hubo que rehacer tres hojas. Desde entonces, cada supuesto del plan lleva su fuente y su fecha de consulta en la hoja de supuestos, al lado del número. Cuesta cinco minutos por supuesto y evita una discusión sobre si el plan «sale de verdad» de algún lado.</p></div></section>
+<section><h2>Calidad de las fuentes: revisiones de series, rezagos de publicación y comparabilidad entre países</h2><div class="prose"><p>Un número publicado no es un número definitivo. Tres problemas aparecen al usar datos públicos:</p><ul><li><b>Revisiones.</b> Las cifras del PIB, por ejemplo, se publican primero con la información disponible y se corrigen cuando llegan datos más completos. Lo mismo hacen las proyecciones del FMI, que se publican dos veces al año, en abril y octubre, con actualizaciones intermedias en enero y julio (fuente: <a href="https://www.imf.org/en/Publications/WEO" target="_blank" rel="noopener">FMI, Perspectivas de la economía mundial</a>). La estimación del crecimiento de un mismo año cambia de una publicación a otra.</li><li><b>Rezagos.</b> El dato llega después del periodo: el trimestre termina y la cifra sale más tarde, con un retraso distinto según la serie y el país. Un plan que se arma con el último dato disponible usa, sin saberlo, una foto vieja. La práctica del <a href="https://aaramirez.github.io/planificacion-estrategica/14-planificacion-adaptativa.html" target="_blank" rel="noopener">capítulo 14</a> enseña a mirar el calendario de publicaciones para saber qué serie sirve de señal y cuál llega tarde.</li><li><b>Comparabilidad.</b> Dos países pueden llamar igual a cosas distintas: cada uno elige su año base para los precios constantes, define de manera propia qué es empleo informal (aunque hay criterios internacionales de la OIT) o mide el desempleo con encuestas de distinta cobertura. Comparar dos países con la tabla de un solo organismo, que armoniza las definiciones, es más seguro que juntar dos tablas nacionales. Siempre se lee la <b>nota metodológica</b> (los metadatos) del indicador.</li></ul></div><figure class="fig fig-comparacion" id="15-diagrama-5"><div class="lienzo"><svg viewBox="0 0 420 330" role="img" aria-label="Una misma cifra, tres publicaciones. Con valores inventados para ilustrar, la estimación del crecimiento de un año aparece como 2,4 por ciento en abril, 2,1 por ciento en octubre y 1,6 por ciento en la publicación de abril del año siguiente. Abajo, el camino de una cifra: el periodo termina y el trimestre cierra; sale la primera publicación, que llega con rezago; y después llegan las revisiones, que cambian la cifra. La regla práctica: guarda la fecha en que bajaste el dato."><defs><marker id="p15d5-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/>
+</marker><marker id="p15d5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/>
+</marker><marker id="p15d5-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/>
+</marker><marker id="p15d5-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/>
+</marker></defs><text x="8" y="18" text-anchor="start" class="t t-b">Crecimiento de un año, según cuándo</text>
+<text x="8" y="35" text-anchor="start" class="t t-b">se publicó (valores inventados)</text>
+<text x="8" y="72" text-anchor="start" class="t t-s">Abril</text>
+<rect x="108" y="56" width="192.0" height="26" rx="4" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="308.0" y="74" text-anchor="start" class="t t-b">2,4 %</text>
+<text x="8" y="112" text-anchor="start" class="t t-s">Octubre</text>
+<rect x="108" y="96" width="168.0" height="26" rx="4" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="284.0" y="114" text-anchor="start" class="t t-b">2,1 %</text>
+<text x="8" y="152" text-anchor="start" class="t t-s">Abril siguiente</text>
+<rect x="108" y="136" width="128.0" height="26" rx="4" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="244.0" y="154" text-anchor="start" class="t t-b">1,6 %</text>
+<text x="8" y="190" text-anchor="start" class="t t-b">El camino de una cifra</text>
+<rect x="8" y="200" width="124" height="84" rx="8" class="caja"/>
+<text x="70" y="220" text-anchor="middle" class="t t-b">Fin del</text>
+<text x="70" y="236" text-anchor="middle" class="t t-b">periodo</text>
+<text x="70" y="264" text-anchor="middle" class="t t-s">El trimestre cierra.</text>
+<line x1="134" y1="242" x2="146" y2="242" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d5-m)"/>
+<rect x="148" y="200" width="124" height="84" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="210" y="220" text-anchor="middle" class="t t-b">Primera</text>
+<text x="210" y="236" text-anchor="middle" class="t t-b">publicación</text>
+<text x="210" y="264" text-anchor="middle" class="t t-s">Llega con rezago.</text>
+<line x1="274" y1="242" x2="286" y2="242" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d5-m)"/>
+<rect x="288" y="200" width="124" height="84" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="350" y="220" text-anchor="middle" class="t t-b">Revisiones</text>
+<text x="350" y="264" text-anchor="middle" class="t t-s">La cifra cambia.</text>
+<text x="210" y="310" text-anchor="middle" class="t t-b">Guarda la fecha en que bajaste el dato.</text>
+</svg></div><figcaption><b>Una misma cifra, tres publicaciones.</b> Con valores inventados para ilustrar, la estimación del crecimiento de un año aparece como 2,4 % en abril, 2,1 % en octubre y 1,6 % en la publicación del año siguiente. Abajo, el camino de una cifra: el periodo termina, sale la primera publicación con rezago y después llegan las revisiones. La regla práctica: guarda con cada dato la fecha en que lo bajaste.</figcaption></figure><div class="prose"><p>La regla práctica es una sola: <b>cada versión del plan guarda una foto fechada de los datos que usó</b>. Así, cuando en marzo de 2028 alguien pregunte por qué el plan de 2027 suponía un crecimiento de 2,5 %, se puede responder con el dato que existía ese día, en vez de con el de hoy, que ya cambió. Es una de las tareas de Gabriela Ferreyra como dueña del dato (el curso <a href="https://aaramirez.github.io/ciclo-de-vida-del-dato/" target="_blank" rel="noopener">«Ciclo de vida y gobierno del dato»</a> trata los roles y la calidad a fondo).</p></div></section>
+<section><h2>Automatizar la actualización: de la descarga manual a las interfaces de programación (API) de datos abiertos</h2><div class="prose"><p>Hasta aquí, cada dato se baja a mano: se entra al sitio, se descarga un archivo y se pega en la hoja. Funciona para diez números. Para cuarenta supuestos que se actualizan cada trimestre, se vuelve un trabajo que nadie quiere hacer y que se hace mal.</p><p>Una API es una puerta por la que un programa pide datos a otro sin pasar por una página web. Imagina un restaurante: no entras a la cocina a buscar tu plato; le pides al mesero con una frase fija («una sopa del día») y te lo trae. La API es el mesero de los datos: pides un indicador, un país y unos años, con una dirección web que sigue un formato fijo, y vuelve la respuesta en un formato que una máquina entiende.</p><p>La respuesta suele venir en <b>JSON</b> (<i>JavaScript Object Notation</i>, notación de objetos de JavaScript), un texto con pares «nombre: valor»; o en <b>CSV</b> (<i>Comma-Separated Values</i>, valores separados por comas), que una hoja de cálculo abre directamente.</p><p>Varias fuentes de la región ofrecen una API pública. Entre las que se pueden consultar sin registro, a diciembre de 2026: la de <b>indicadores del Banco Mundial</b> (<a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation" target="_blank" rel="noopener">documentación</a>), la de <b>CEPALSTAT</b> (por ejemplo, el indicador 2205, PIB por habitante, se pide en <a href="https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/2205/data?lang=es&amp;format=json" target="_blank" rel="noopener">esta dirección</a>) y la de las series del <b>Banco Central de Reserva del Perú</b> (<a href="https://estadisticas.bcrp.gob.pe/estadisticas/series/ayuda/api" target="_blank" rel="noopener">guía de la API</a>). Varios bancos centrales y el FMI tienen las suyas; unas piden registro y claves, y las condiciones de uso cambian.</p></div><figure class="fig fig-arquitectura" id="15-diagrama-4"><div class="lienzo"><svg viewBox="0 0 420 464" role="img" aria-label="Arquitectura de datos de planificación en cinco capas, de arriba abajo. Uno, fuentes públicas: banco central, instituto de estadística, CEPAL, Banco Mundial y FMI; se cita organismo, serie y fecha. Dos, captura, con descarga manual o interfaz de programación (API) programada; Tomás Quintero arma el script. Tres, zona de datos con foto fechada: cada versión del plan guarda los datos que usó; Gabriela Ferreyra es la dueña del dato. Cuatro, modelo de planificación, en hoja o plataforma, con supuestos, cálculos y resultados; Daniela Ortiz y Valeria Saavedra. Cinco, tablero de revisión con señales y avance de las iniciativas; Camila Rojas, seguimiento."><defs><marker id="p15d4-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/>
+</marker><marker id="p15d4-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/>
+</marker><marker id="p15d4-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/>
+</marker><marker id="p15d4-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/>
+</marker></defs><rect x="8" y="8" width="404" height="84" rx="8" class="caja"/>
+<text x="20" y="30" text-anchor="start" class="t t-b">1. Fuentes públicas</text>
+<text x="20" y="48" text-anchor="start" class="t t-s">Banco central, instituto de estadística,</text>
+<text x="20" y="62" text-anchor="start" class="t t-s">CEPAL, Banco Mundial, FMI.</text>
+<text x="20" y="82" text-anchor="start" class="t t-s t-m">Se cita: organismo, serie y fecha</text>
+<line x1="210" y1="93" x2="210" y2="105" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d4-m)"/>
+<rect x="8" y="106" width="404" height="84" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="128" text-anchor="start" class="t t-b">2. Captura</text>
+<text x="20" y="146" text-anchor="start" class="t t-s">Descarga manual o interfaz de programación</text>
+<text x="20" y="160" text-anchor="start" class="t t-s">(API) programada.</text>
+<text x="20" y="180" text-anchor="start" class="t t-s t-m">Quién: Tomás Quintero arma el script</text>
+<line x1="210" y1="191" x2="210" y2="203" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d4-m)"/>
+<rect x="8" y="204" width="404" height="70" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="20" y="226" text-anchor="start" class="t t-b">3. Zona de datos con foto fechada</text>
+<text x="20" y="244" text-anchor="start" class="t t-s">Cada versión del plan guarda los datos que usó.</text>
+<text x="20" y="264" text-anchor="start" class="t t-s t-m">Quién: Gabriela Ferreyra, dueña del dato</text>
+<line x1="210" y1="275" x2="210" y2="287" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d4-m)"/>
+<rect x="8" y="288" width="404" height="84" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="310" text-anchor="start" class="t t-b">4. Modelo de planificación</text>
+<text x="20" y="328" text-anchor="start" class="t t-s">Hoja o plataforma: supuestos, cálculos y</text>
+<text x="20" y="342" text-anchor="start" class="t t-s">resultados.</text>
+<text x="20" y="362" text-anchor="start" class="t t-s t-m">Quién: Daniela Ortiz y Valeria Saavedra</text>
+<line x1="210" y1="373" x2="210" y2="385" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p15d4-m)"/>
+<rect x="8" y="386" width="404" height="70" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="20" y="408" text-anchor="start" class="t t-b">5. Tablero de revisión</text>
+<text x="20" y="426" text-anchor="start" class="t t-s">Señales y avance de las iniciativas.</text>
+<text x="20" y="446" text-anchor="start" class="t t-s t-m">Quién: Camila Rojas, seguimiento</text>
+</svg></div><figcaption><b>Arquitectura de datos de planificación.</b> Cinco capas de arriba abajo: fuentes públicas (banco central, instituto de estadística, CEPAL, Banco Mundial, FMI); captura, con descarga manual o API programada; zona de datos con foto fechada de lo que usó cada versión del plan; modelo de planificación, en hoja o plataforma; y tablero de revisión. A la derecha, quién se ocupa de cada capa en Alimentos Ejemplo.</figcaption></figure><div class="prose"><p>La arquitectura de la figura es el resultado práctico. Tomás arma un pequeño proceso que, cada trimestre, pide los indicadores a las APIs, los guarda con su fecha en la zona de datos de Gabriela y los deja disponibles para el modelo. En una hoja, esto se hace con la conexión a datos de la web (<b>Power Query</b> en Excel, o funciones de importación en las Hojas de cálculo de Google); con unas pocas líneas de Python, por ejemplo con la biblioteca <a href="https://pypi.org/project/wbgapi/" target="_blank" rel="noopener">wbgapi</a> para el Banco Mundial; o con la herramienta de integración que ya use la empresa.</p><p>Tres cuidados con lo automático:</p><ol class="steps"><li><span><b>Una actualización automática que cambia el plan sin avisar es un riesgo.</b> Los datos nuevos se guardan como una versión nueva y alguien decide si el modelo los toma.</span></li><li><span><b>Las APIs cambian.</b> Una serie se renombra, un indicador se retira. El proceso tiene que avisar cuando falla en lugar de dejar el dato viejo sin decirlo.</span></li><li><span><b>Los límites de uso y los términos del servicio.</b> Pocas consultas por trimestre no son un problema; miles por minuto sí.</span></li></ol></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Pide una serie a la API del Banco Mundial</h3></div><p>No necesitas registro ni instalar nada. Vas a pedir a la API del Banco Mundial el crecimiento anual del PIB de un país, directamente desde la barra de direcciones. Usa el código de tres letras de tu país (por ejemplo, BRA para Brasil; el listado de códigos está en la <a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation" target="_blank" rel="noopener">documentación</a>).</p><ol class="steps"><li><span>Copia esta dirección en una pestaña nueva, cambia <code>BRA</code> por el código de tu país y abre el resultado: <code>https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.KD.ZG?format=json&amp;date=2020:2026</code></span></li><li><span>En la respuesta, mira la primera parte (la «cabecera»: <code>page</code>, <code>pages</code>, <code>total</code>, <code>lastupdated</code>) y después la lista de años. Cada registro trae, entre otros, los campos <code>indicator</code>, <code>country</code>, <code>countryiso3code</code>, <code>date</code> y <code>value</code>.</span></li><li><span>Anota qué años aparecen y cuáles no (pediste hasta 2026), y qué dice <code>lastupdated</code>.</span></li><li><span>Copia los valores a una hoja de cálculo, un año por fila, con dos columnas (año y crecimiento). Haz un gráfico de línea. Anota debajo la fuente y la fecha de hoy, como en la regla de citar.</span></li></ol><p><b>Qué observar:</b> la respuesta tiene un orden fijo: una cabecera y una lista de registros, de más reciente a más antiguo. Pediste hasta 2026 y, a diciembre de 2026, el último año que vuelve es 2025: el año en curso todavía no tiene dato y ni siquiera aparece en la lista. En otros países o indicadores un año puede venir con <code>value</code> vacío (<code>null</code>), que también significa «todavía no hay dato». La fecha <code>lastupdated</code> te dice cuándo se actualizó la base; si la repites en seis meses, los últimos valores pueden haber cambiado. Observa también que el valor trae muchos decimales: para el plan basta uno, y mostrar más da una falsa sensación de precisión. Si tu país no devuelve datos, prueba otro código.</p></div><div class="quiz"><h3>Pruébate</h3><details><summary>¿Por qué la hoja de cálculo sigue siendo una herramienta de planificación respetable?</summary><p>Porque es barata, todos la saben usar y permite probar ideas rápido. Se vuelve un problema cuando los supuestos son cientos, los usuarios son muchos y nada obliga a que el modelo esté ordenado.</p></details><details><summary>Nombra tres de los cinco errores típicos de una hoja de cálculo de planificación.</summary><p>Un supuesto escondido en una fórmula, un número pegado, un rango mal copiado, monedas mezcladas y una referencia corrida.</p></details><details><summary>¿Qué significa «planificación por inductores»?</summary><p>Que en lugar de escribir el resultado de cada área se escriben los inductores (volumen, precio, tipo de cambio, inflación) y las fórmulas calculan el resultado. Al cambiar un inductor se recalcula todo.</p></details><details><summary>¿Qué hace una plataforma de gestión de la estrategia y qué no hace?</summary><p>Lleva objetivos, OKR e iniciativas con dueño, fecha y estado. No hace el presupuesto ni decide qué objetivos son los correctos.</p></details><details><summary>¿Por qué se guarda la fecha en que se bajó cada dato?</summary><p>Porque las series se revisan: una cifra puede cambiar entre publicaciones, y la versión del plan debe poder explicarse con el dato que existía ese día.</p></details><details><summary>¿Qué es una API, con una analogía?</summary><p>Una puerta para que un programa pida datos a otro con un formato fijo, como el mesero que trae el plato que pides sin que entres a la cocina.</p></details></div><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es una <b>clave de API</b> (<i>API key</i>) y por qué unas fuentes la piden y otras no?<small>Pista: busca «qué es una API key y para qué sirve».</small></li><li>¿Qué es <b>SDMX</b> y por qué lo usan los organismos estadísticos para compartir series?<small>Pista: busca «SDMX estándar estadística».</small></li><li>¿Qué es una <b>referencia absoluta</b> (con el signo <code>$</code>) en una hoja de cálculo y cuándo evita un error de «referencia corrida»?<small>Pista: busca «referencia absoluta y relativa Excel».</small></li><li>¿Qué es un <b>diccionario de datos</b> y qué debería decir sobre un indicador que bajas de una API?<small>Pista: busca «metadatos de un indicador».</small></li><li>¿Qué es el <b>PIB a precios constantes</b> y qué significa el «año base» en las series de cada país?<small>Pista: busca «PIB nominal y real año base».</small></li></ol></div><div class="vids"><span>Para saber más</span><a class="vid" href="https://panko.com/ssr/Audits.html" target="_blank" rel="noopener">Panko, «Audits of Operational Spreadsheets» <small>lectura (inglés)</small></a><a class="vid" href="https://foreignpolicy.com/2013/05/09/reinhart-and-rogoff-issue-correction/" target="_blank" rel="noopener">Foreign Policy, «Reinhart and Rogoff issue correction» (2013) <small>lectura (inglés)</small></a><a class="vid" href="https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation" target="_blank" rel="noopener">Documentación de la API de indicadores del Banco Mundial <small>referencia (inglés)</small></a><a class="vid" href="https://statistics.cepal.org/portal/cepalstat/index.html" target="_blank" rel="noopener">CEPALSTAT, base de datos y estadísticas de la CEPAL <small>datos</small></a><a class="vid" href="https://observatorioplanificacion.cepal.org/es" target="_blank" rel="noopener">Observatorio Regional de Planificación para el Desarrollo (CEPAL) <small>datos</small></a><a class="vid" href="https://estadisticas.bcrp.gob.pe/estadisticas/series/ayuda/api" target="_blank" rel="noopener">Series estadísticas del Banco Central de Reserva del Perú, con API <small>referencia</small></a><a class="vid" href="https://www.imf.org/en/Publications/WEO" target="_blank" rel="noopener">Perspectivas de la economía mundial del FMI <small>datos (inglés)</small></a><a class="vid" href="https://www.cascade.app/" target="_blank" rel="noopener">Cascade <small>ejemplo de plataforma de gestión de la estrategia</small></a><a class="vid" href="https://learn.microsoft.com/en-us/viva/goals/goals-retirement-faq" target="_blank" rel="noopener">Anuncio del retiro de Viva Goals (Microsoft) <small>referencia (inglés)</small></a></div><div class="prose"><p>La idea clave: <b>La herramienta no hace la estrategia: hace que los supuestos queden a la vista, que las versiones se puedan comparar y que la revisión no dependa de una persona.</b></p></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function(){
+  const R=document.querySelector('[id="15-lab-1"]');
+  const q=s=>R.querySelector(s);
+  const AN=['2027','2028','2029','2030','2031'],COL=['B','C','D','E','F'];
+  const INF=[7,6,5,4,4],VOL=[3,3,3,3,3],IUS=[2.5,2.5,2.5,2.5,2.5],TC=[1050,1100,1140,1170,1200];
+  const ROWS=['Inflación','Volumen','Infl. US$','Tipo cambio','Ingresos','Costo var.','Costo fijo','Costo US$','EBITDA'];
+  const SEC={0:'Supuestos',4:'Cálculos (miles de millones de pesos; dólares en US$ M)',8:'Resultado (US$ M)'};
+  const ERR=[
+    {id:'e1',n:'Un supuesto escondido en la fórmula',r:4,c:2,txt:'En ingresos 2029 la inflación (6,0 %) está escrita dentro de la fórmula y no viene de la fila de supuestos.'},
+    {id:'e2',n:'Un número pegado',r:6,c:3,txt:'Los costos fijos 2030 son un número pegado (34,5, el valor de 2029): no se mueven con la inflación.'},
+    {id:'e3',n:'Un rango mal copiado',r:-1,c:-1,txt:'El total suma solo hasta 2030: el rango se quedó corto y deja fuera 2031.'},
+    {id:'e4',n:'Monedas mezcladas',r:8,c:1,txt:'En EBITDA 2028 los costos en dólares se restan antes de dividir entre el tipo de cambio.'},
+    {id:'e5',n:'Una referencia corrida',r:5,c:1,txt:'En costos variables 2028 la fórmula usa la inflación de la columna de al lado (2027).'}
+  ];
+  const fix={e1:false,e2:false,e3:false,e4:false,e5:false};
+  let sel=null,prev=null;
+  const nf=(n,d)=>{const s=n.toFixed(d).split('.');s[0]=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.');return s.join(',');};
+  const pc=v=>nf(v,1)+' %';
+  function datos(){
+    const si=+q('#pe15l1-si').value,st=+q('#pe15l1-st').value;
+    return {inf:INF.map(x=>x+si),vol:VOL,ius:IUS,tc:TC.map(x=>x*(1+st/100))};
+  }
+  function modelo(d,f){
+    const ing=[],va=[],fi=[],us=[],eb=[];
+    for(let i=0;i<5;i++){
+      const pi=i?ing[i-1]:100000,pv=i?va[i-1]:34800,pf=i?fi[i-1]:29000,pu=i?us[i-1]:16.2;
+      const infIng=(i===2&&!f.e1)?6:d.inf[i];
+      ing.push(pi*(1+d.vol[i]/100)*(1+infIng/100));
+      const infVar=(i===1&&!f.e5)?d.inf[0]:d.inf[i];
+      va.push(pv*(1+d.vol[i]/100)*(1+infVar/100));
+      fi.push((i===3&&!f.e2)?34536:pf*(1+d.inf[i]/100));
+      us.push(pu*(1+d.vol[i]/100)*(1+d.ius[i]/100));
+      eb.push((i===1&&!f.e4)?(ing[i]-va[i]-fi[i]-us[i])/d.tc[i]:(ing[i]-va[i]-fi[i])/d.tc[i]-us[i]);
+    }
+    const n=f.e3?5:4;let tot=0;for(let i=0;i<n;i++)tot+=eb[i];
+    return {ing,va,fi,us,eb,tot,tc:d.tc,inf:d.inf,vol:d.vol,ius:d.ius};
+  }
+  const TODOS={e1:true,e2:true,e3:true,e4:true,e5:true};
+  function valor(m,r,c){
+    return [m.inf[c],m.vol[c],m.ius[c],m.tc[c],m.ing[c],m.va[c],m.fi[c],m.us[c],m.eb[c]][r];
+  }
+  function fmt(r,v){
+    if(r<=2)return pc(v);
+    if(r===3)return nf(v,0);
+    if(r>=4&&r<=6)return nf(v/1000,1);
+    return nf(v,1);
+  }
+  function formula(r,c){
+    const L=COL[c],P=c?COL[c-1]:'';
+    const pas=n=>fix[n];
+    if(r<=3){return 'Dato escrito: '+fmt(r,valor(modelo(datos(),fix),r,c));}
+    if(r===4)return '='+(c?P+'6':'100,0')+'×(1+'+L+'3)×(1+'+((c===2&&!pas('e1'))?'6,0 %':L+'2')+')';
+    if(r===5)return '='+(c?P+'7':'34,8')+'×(1+'+L+'3)×(1+'+((c===1&&!pas('e5'))?'B2':L+'2')+')';
+    if(r===6){if(c===3&&!pas('e2'))return '34,5  (número pegado, sin fórmula)';return '='+(c?P+'8':'29,0')+'×(1+'+L+'2)';}
+    if(r===7)return '='+(c?P+'9':'16,2')+'×(1+'+L+'3)×(1+'+L+'4)';
+    if(r===8){if(c===1&&!pas('e4'))return '=('+L+'6−'+L+'7−'+L+'8−'+L+'9)÷'+L+'5';return '=('+L+'6−'+L+'7−'+L+'8)÷'+L+'5−'+L+'9';}
+  }
+  function esErr(r,c){return ERR.find(e=>e.r===r&&e.c===c);}
+  function construir(){
+    const h=q('#pe15l1-hoja');let s='<div class="pe15l1-h"></div>'+AN.map(a=>'<div class="pe15l1-h">'+a+'</div>').join('');
+    for(let r=0;r<9;r++){
+      if(SEC[r])s+='<div class="pe15l1-e sec">'+SEC[r]+'</div>';
+      s+='<div class="pe15l1-e">'+ROWS[r]+'</div>';
+      for(let c=0;c<5;c++)s+='<button type="button" class="pe15l1-c'+(r<=3?' ent':'')+'" data-r="'+r+'" data-c="'+c+'" aria-label="'+ROWS[r]+' '+AN[c]+', celda '+COL[c]+(r+2)+'"></button>';
+    }
+    s+='<div class="pe15l1-e sec">Total</div><div class="pe15l1-e">Suma EBITDA</div><button type="button" class="pe15l1-c" data-r="9" data-c="0" aria-label="Total del EBITDA, celda B12" style="grid-column:2/-1"></button>';
+    h.innerHTML=s;
+  }
+  function pintar(mover){
+    const d=datos(),m=modelo(d,fix),ok=modelo(d,TODOS);
+    const cur={};
+    R.querySelectorAll('.pe15l1-c').forEach(b=>{
+      const r=+b.dataset.r,c=+b.dataset.c;
+      let txt,key=r+'_'+c;
+      if(r===9){txt=nf(m.tot,1);}
+      else txt=fmt(r,valor(m,r,c));
+      b.textContent=txt;cur[key]=txt;
+      b.classList.toggle('mov',!!(mover&&prev&&prev[key]!==txt));
+      b.classList.toggle('sel',!!sel&&sel.r===r&&sel.c===c);
+      const e=r<9?esErr(r,c):null;
+      b.classList.toggle('ok',!!(e&&fix[e.id])||(r===9&&fix.e3));
+    });
+    prev=cur;
+    q('#pe15l1-t1').textContent='US$ '+nf(m.tot,1)+' M';
+    q('#pe15l1-t2').textContent='US$ '+nf(ok.tot,1)+' M';
+    const hechos=ERR.filter(e=>fix[e.id]);
+    q('#pe15l1-n').textContent=hechos.length+' de 5';
+    q('#pe15l1-lista').innerHTML=hechos.length?hechos.map(e=>{
+      const f2=Object.assign({},TODOS);f2[e.id]=false;
+      const ef=modelo(d,f2).tot-ok.tot;
+      return '<li><b>'+e.n+'.</b> '+e.txt+' Movía el total en '+(ef>=0?'+':'−')+nf(Math.abs(ef),1)+' M.</li>';
+    }).join(''):'<li>Todavía ninguno.</li>';
+    return {m,ok};
+  }
+  function mostrarSel(){
+    const f=q('#pe15l1-form'),b=q('#pe15l1-err');
+    if(!sel){f.textContent='Toca una celda para ver su fórmula.';b.disabled=true;return;}
+    if(sel.r===9){f.textContent='B12: '+(fix.e3?'=SUMA(B10:F10)':'=SUMA(B10:E10)');}
+    else f.textContent=COL[sel.c]+(sel.r+2)+': '+formula(sel.r,sel.c);
+    b.disabled=false;
+  }
+  function texto(m,ok,extra){
+    const dif=m.tot-ok.tot;
+    const hechos=ERR.filter(e=>fix[e.id]).length;
+    let s='';
+    if(extra)s+=extra+' ';
+    if(hechos===5)s+='Hoja limpia: ya no hay diferencia entre lo que muestra y lo que debería mostrar. Mueve los deslizadores: ahora todas las celdas de cálculo responden.';
+    else s+='La hoja muestra US$ '+nf(m.tot,1)+' M y el modelo correcto da US$ '+nf(ok.tot,1)+' M: una diferencia de '+(dif>=0?'+':'−')+nf(Math.abs(dif),1)+' M que nadie vería con solo mirar el total. Truco: mueve un supuesto y mira qué celda de cálculo no se pinta de azul, o compara cada fórmula con la de su vecina.';
+    q('#pe15l1-out').innerHTML='<span>'+s+'</span>';
+  }
+  R.addEventListener('click',ev=>{
+    const b=ev.target.closest('.pe15l1-c');
+    if(!b)return;
+    sel={r:+b.dataset.r,c:+b.dataset.c};
+    const r=pintar(false);mostrarSel();
+    texto(r.m,r.ok,'');
+  });
+  q('#pe15l1-err').addEventListener('click',()=>{
+    if(!sel)return;
+    let e=null;
+    if(sel.r===9)e=ERR.find(x=>x.id==='e3');else e=esErr(sel.r,sel.c);
+    let extra;
+    if(e&&!fix[e.id]){fix[e.id]=true;extra='Acertaste: '+e.n.toLowerCase()+'. Quedó corregido (celda en verde).';}
+    else if(e&&fix[e.id])extra='Ese error ya lo habías corregido.';
+    else extra='Esa celda está bien: su fórmula sigue el mismo patrón que las de su fila.';
+    const r=pintar(false);mostrarSel();texto(r.m,r.ok,extra);
+  });
+  q('#pe15l1-rst').addEventListener('click',()=>{
+    Object.keys(fix).forEach(k=>fix[k]=false);sel=null;prev=null;
+    q('#pe15l1-si').value=0;q('#pe15l1-st').value=0;
+    q('#pe15l1-vi').textContent='+0,0 pp';q('#pe15l1-vt').textContent='+0 %';
+    const r=pintar(false);mostrarSel();texto(r.m,r.ok,'');
+  });
+  function sli(){
+    q('#pe15l1-vi').textContent='+'+nf(+q('#pe15l1-si').value,1)+' pp';
+    q('#pe15l1-vt').textContent='+'+q('#pe15l1-st').value+' %';
+    const r=pintar(true);mostrarSel();texto(r.m,r.ok,'');
+  }
+  q('#pe15l1-si').addEventListener('input',sli);
+  q('#pe15l1-st').addEventListener('input',sli);
+  construir();
+  const r0=pintar(false);mostrarSel();texto(r0.m,r0.ok,'');
+})();
+</script>
+<script>
+(function(){
+  const R=document.querySelector('[id="15-lab-2"]');
+  const q=s=>R.querySelector(s);
+  const CRIT=['costo','escenarios','integración','gobierno','facilidad de uso'];
+  const FAM=[
+    {n:'Hoja de cálculo',d:'Excel, Hojas de Google',s:[5,3,2,1,5]},
+    {n:'Hoja con datos conectados y tablero',d:'Power Query y Power BI, Looker Studio',s:[4,3,4,3,4]},
+    {n:'Plataforma de planificación (EPM)',d:'Anaplan, Pigment, SAP Analytics Cloud, Oracle EPM',s:[1,5,4,5,3]},
+    {n:'Plataforma de gestión de la estrategia',d:'Cascade, WorkBoard',s:[3,1,3,4,4]}
+  ];
+  const PERF={hoy:[7,5,5,5,8],esc:[4,10,6,6,4],min:[10,3,3,2,8],gob:[2,6,8,10,4]};
+  let w=PERF.hoy.slice();
+  const nf=(n,d)=>n.toFixed(d).replace('.',',');
+  function pintar(){
+    const tot=w.reduce((a,b)=>a+b,0);
+    w.forEach((v,i)=>{q('#pe15l2-v'+i).textContent=v;q('#pe15l2-w'+i).value=v;});
+    const pt=FAM.map(f=>({f,p:tot?f.s.reduce((a,s,i)=>a+s*w[i],0)/tot:0}));
+    pt.sort((a,b)=>b.p-a.p);
+    q('#pe15l2-rank').innerHTML=pt.map((x,i)=>'<div class="pe15l2-f'+(i===0&&tot?' top':'')+'"><div class="pe15l2-nom">'+(i+1)+'. '+x.f.n+'<span>'+nf(x.p,2)+'</span></div><div class="pe15l2-bar"><i style="width:'+(x.p/5*100)+'%"></i></div><div class="pe15l2-sub">'+x.f.d+'</div></div>').join('');
+    let m;
+    if(!tot)m='Con todos los pesos en cero no hay nada que comparar: sube al menos un criterio.';
+    else{
+      const dif=pt[0].p-pt[1].p;
+      const mayor=CRIT[w.indexOf(Math.max.apply(null,w))];
+      m='Con estos pesos, el criterio que más pesa es «'+mayor+'» y gana «'+pt[0].f.n+'» con '+nf(pt[0].p,2)+' puntos, '+nf(dif,2)+' sobre «'+pt[1].f.n+'». ';
+      m+=dif<0.3?'Es una diferencia pequeña: casi un empate. Cambiar un peso un par de puntos puede dar vuelta al orden, así que la decisión se toma con otros argumentos (quién lo va a mantener, cuánto tarda en montarse). ':'Con estos pesos la ventaja es amplia; aun así mueve los pesos y mira si el ganador resiste. ';
+      m+='Recuerda que las familias no se excluyen: la hoja, el tablero y la plataforma de estrategia suelen convivir.';
+    }
+    q('#pe15l2-out').innerHTML='<span>'+m+'</span>';
+  }
+  R.querySelectorAll('.pe15l2-perf button').forEach(b=>b.addEventListener('click',()=>{
+    w=PERF[b.dataset.p].slice();
+    R.querySelectorAll('.pe15l2-perf button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+    pintar();
+  }));
+  for(let i=0;i<5;i++)q('#pe15l2-w'+i).addEventListener('input',e=>{
+    w[i]=+e.target.value;
+    R.querySelectorAll('.pe15l2-perf button').forEach(x=>x.setAttribute('aria-pressed','false'));
+    pintar();
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

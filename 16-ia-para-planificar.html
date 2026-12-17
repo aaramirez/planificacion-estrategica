@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IA para planificar · Planificación estratégica en América Latina · Planificación estratégica en América Latina</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Cómo planifica su estrategia una empresa que opera en América Latina: el contexto regional (inflación, tipo de cambio, ciclos políticos y regulatorios, informalidad, financiamiento y costo de capital, empresas familiares, planes nacionales de desarrollo, integración y comercio) como hilo conductor; las metodologías para entender el entorno y la empresa (propósito, PESTEL, cinco fuerzas, cadena de valor, recursos y capacidades, FODA y sus límites); escenarios y prospectiva (el método Shell, Godet, Mojica, MICMAC y matriz de actores); océano azul; y su traducción en gestión con Balanced Scorecard, mapas estratégicos, Hoshin Kanri, OKR, presupuesto, portafolio de iniciativas y planificación adaptativa, con las herramientas, los datos públicos y la IA que lo sostienen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="ia-para-planificar">
+<header class="topbar"><a class="brand" href="index.html">Planificación <b>estratégica</b> en América Latina</a><span class="eyebrow">Curso visual e interactivo · Empresas</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 16 DE 16</span><h1>La inteligencia artificial en la planificación: escanear el entorno y armar escenarios</h1><p class="lede">Ricardo Benavides le hace a Daniela Ortiz una pregunta que el presupuesto no contesta: «¿qué probabilidad hay de que el año que viene no lleguemos a los 20 millones de EBITDA?». Daniela, a su vez, quiere que un asistente de IA lea todos los días las noticias del país y de la región. Este capítulo muestra qué puede hacer hoy la IA para vigilar el entorno, resumir documentos, proponer escenarios y simular el plan, qué riesgos trae y cómo se trabaja con ella sin darle la decisión. Harás tres laboratorios (un escáner de titulares, una simulación de Monte Carlo y una verificación de afirmaciones) y una práctica con el plan nacional de desarrollo de tu país.</p><p class="descargas"><a href="16-ia-para-planificar.md" download>Descargar en Markdown (.md)</a><a href="curso-completo.md" download>El curso completo (.md)</a></p></header>
+<section><div class="prose"><p><b>Ricardo Benavides</b>, director general de <b>Alimentos Ejemplo</b>, un fabricante ficticio de alimentos envasados, le hace a <b>Daniela Ortiz</b> una pregunta en la última reunión del año: «El presupuesto de 2027 dice 21,78 millones de EBITDA (<i>Earnings Before Interest, Taxes, Depreciation and Amortization</i>, la utilidad antes de intereses, impuestos, depreciación y amortización). ¿Qué probabilidad hay de que no lleguemos ni a los 20?». Daniela sabe que el presupuesto da un solo número y que la pregunta pide una distribución. Esa tarde le pide a <b>Tomás Quintero</b>, analista de inteligencia de negocios, que la responda con una simulación. Y de paso le plantea otra idea: que un asistente de inteligencia artificial (IA, <i>artificial intelligence</i>, AI) lea cada mañana las noticias de la región y le avise de lo que mueve el plan. Tomás pone una condición: «Puedo hacer las dos cosas, pero la IA no firma nada».</p><p>Todos los datos de la empresa son <b>sintéticos</b>. En este capítulo nunca se pega información de una empresa real en un asistente, y la práctica final también lo pide.</p></div></section>
+<section><h2>El asistente que lee todo el periódico: qué puede delegarse y qué no</h2><div class="prose"><p>Imagina a un practicante brillante que leyó todos los periódicos, todos los informes y todas las leyes, y que contesta en segundos. Tiene dos defectos. A veces dice con total seguridad algo que no existe, y no se acuerda de dónde lo sacó. Además, no conoce tu empresa ni lo que está en juego. Lo mandarías a leer, a resumir y a proponer ideas. No le dejarías firmar el plan.</p></div><div class="analogia"><b>Imagínalo así</b><p>El practicante que lo leyó todo. Un <b>modelo de lenguaje</b> (<i>language model</i>) es un programa entrenado con una enorme cantidad de texto que escribe respuestas plausibles. Eso lo hace muy útil para leer, resumir y proponer, y por eso mismo puede equivocarse con soltura: su trabajo es producir texto que suene bien, no garantizar que sea cierto. Delegas la lectura y la primera idea; te quedas con la verificación y la decisión.</p></div><figure class="fig fig-comparacion" id="16-diagrama-1"><div class="lienzo"><svg viewBox="0 0 420 264" role="img" aria-label="Qué se delega y qué no. A la izquierda, en verde, lo que se delega con verificación: leer y resumir documentos largos, clasificar noticias por factor, proponer incertidumbres, escribir borradores de historias, buscar lo que se pasó por alto y correr simulaciones. A la derecha, en naranja, lo que no se delega: elegir la apuesta estratégica, aceptar el riesgo, verificar las cifras clave, decidir qué se publica y compartir datos confidenciales de la empresa."><defs><marker id="p16d1-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/>
+</marker><marker id="p16d1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/>
+</marker><marker id="p16d1-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/>
+</marker><marker id="p16d1-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/>
+</marker></defs><rect x="8" y="8" width="196" height="248" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="20" y="30" text-anchor="start" class="t t-b">Se delega, con verificación</text>
+<text x="20" y="54" text-anchor="start" class="t">•</text>
+<text x="34" y="54" text-anchor="start" class="t">Leer y resumir</text>
+<text x="34" y="70" text-anchor="start" class="t">documentos largos</text>
+<text x="20" y="94" text-anchor="start" class="t">•</text>
+<text x="34" y="94" text-anchor="start" class="t">Clasificar noticias</text>
+<text x="34" y="110" text-anchor="start" class="t">por factor</text>
+<text x="20" y="134" text-anchor="start" class="t">•</text>
+<text x="34" y="134" text-anchor="start" class="t">Proponer incertidumbres</text>
+<text x="20" y="158" text-anchor="start" class="t">•</text>
+<text x="34" y="158" text-anchor="start" class="t">Escribir borradores</text>
+<text x="34" y="174" text-anchor="start" class="t">de historias</text>
+<text x="20" y="198" text-anchor="start" class="t">•</text>
+<text x="34" y="198" text-anchor="start" class="t">Buscar lo que se</text>
+<text x="34" y="214" text-anchor="start" class="t">pasó por alto</text>
+<text x="20" y="238" text-anchor="start" class="t">•</text>
+<text x="34" y="238" text-anchor="start" class="t">Correr simulaciones</text>
+<rect x="216" y="8" width="196" height="248" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="228" y="30" text-anchor="start" class="t t-b">No se delega</text>
+<text x="228" y="54" text-anchor="start" class="t">•</text>
+<text x="242" y="54" text-anchor="start" class="t">Elegir la apuesta</text>
+<text x="242" y="70" text-anchor="start" class="t">estratégica</text>
+<text x="228" y="94" text-anchor="start" class="t">•</text>
+<text x="242" y="94" text-anchor="start" class="t">Aceptar el riesgo</text>
+<text x="228" y="118" text-anchor="start" class="t">•</text>
+<text x="242" y="118" text-anchor="start" class="t">Verificar las</text>
+<text x="242" y="134" text-anchor="start" class="t">cifras clave</text>
+<text x="228" y="158" text-anchor="start" class="t">•</text>
+<text x="242" y="158" text-anchor="start" class="t">Decidir qué se</text>
+<text x="242" y="174" text-anchor="start" class="t">publica</text>
+<text x="228" y="198" text-anchor="start" class="t">•</text>
+<text x="242" y="198" text-anchor="start" class="t">Compartir datos</text>
+<text x="242" y="214" text-anchor="start" class="t">confidenciales de</text>
+<text x="242" y="230" text-anchor="start" class="t">la empresa</text>
+</svg></div><figcaption><b>Qué se delega y qué no.</b> A la izquierda, en verde, lo que puede delegarse con verificación: leer y resumir documentos largos, clasificar noticias por factor, proponer incertidumbres, escribir borradores de historias, buscar lo que se pasó por alto y correr simulaciones. A la derecha, en naranja, lo que no se delega: elegir la apuesta estratégica, aceptar el riesgo, verificar las cifras clave, decidir qué se publica y compartir datos confidenciales de la empresa.</figcaption></figure><div class="prose"><p>La regla que sale de la figura es sencilla: <b>la IA acelera el trabajo de entender; la responsabilidad de decidir y de verificar sigue siendo de una persona con nombre</b>. Eso no es desconfianza hacia la tecnología. Una cifra que va a la junta tiene que tener alguien que responda por ella.</p><p>El curso trata dos usos del mundo de la planificación: la IA para leer y proponer (secciones 2 a 4) y la IA como parte de una simulación o pronóstico (sección 5). Para el uso de la IA como analista de datos en general, mira el capítulo <a href="https://aaramirez.github.io/analitica-de-negocio/15-herramientas-e-ia-como-analista.html" target="_blank" rel="noopener">15 de «Analítica de datos para el negocio»</a>.</p></div></section>
+<section><h2>Escanear el entorno (<i>horizon scanning</i>): noticias, normas, informes y redes, con fuentes citadas</h2><div class="prose"><p>En el capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/06-entorno-pestel-y-porter.html" target="_blank" rel="noopener">6</a> se miró el entorno con el PESTEL (<i>Political, Economic, Social, Technological, Environmental and Legal</i>: político, económico, social, tecnológico, ecológico y legal) en un taller. El problema es que el entorno no se detiene después del taller: la ley que cambia en mayo o el arancel que baja en agosto aparecen cuando el plan ya está impreso. El <b>escaneo del entorno</b> (<i>horizon scanning</i>) es la práctica de buscar de forma sistemática las señales de cambio antes de que se conviertan en noticia grande, y de decidir cuáles importan para el plan. Una <b>señal débil</b> (<i>weak signal</i>) es un indicio pequeño, todavía sin mucho peso, de algo que podría crecer: un proyecto de ley en comisión, una startup que abre una línea nueva, una disminución en un precio que casi nadie mira.</p><p>Hacerlo a mano consume horas. Con ayuda de un asistente, el trabajo se divide en pasos, y en cada uno se sabe quién hace qué:</p></div><figure class="fig fig-flujo" id="16-diagrama-2"><div class="lienzo"><svg viewBox="0 0 420 364" role="img" aria-label="Escaneo del entorno con IA en seis pasos, de arriba abajo. Uno, definir el foco y las fuentes: lo hace la persona. Dos, recolectar noticias, normas e informes, siempre con enlace: la IA ayuda. Tres, clasificar por factor del PESTEL: la IA ayuda. Cuatro, valorar si importa y si es seguro: la persona con apoyo de la IA. Cinco, verificar la fuente original: la persona. Seis, registrar y llevar a la revisión trimestral: la persona."><defs><marker id="p16d2-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/>
+</marker><marker id="p16d2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/>
+</marker><marker id="p16d2-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/>
+</marker><marker id="p16d2-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/>
+</marker></defs><rect x="8" y="8" width="404" height="46" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="28" text-anchor="start" class="t t-b">1. Definir el foco y las fuentes</text>
+<text x="20" y="45" text-anchor="start" class="t t-s t-m">Persona</text>
+<line x1="210.0" y1="55" x2="210.0" y2="67" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d2-m)"/>
+<rect x="8" y="68" width="404" height="46" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="20" y="88" text-anchor="start" class="t t-b">2. Recolectar, siempre con enlace</text>
+<text x="20" y="105" text-anchor="start" class="t t-s t-m">La IA ayuda</text>
+<line x1="210.0" y1="115" x2="210.0" y2="127" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d2-m)"/>
+<rect x="8" y="128" width="404" height="46" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="20" y="148" text-anchor="start" class="t t-b">3. Clasificar por factor del PESTEL</text>
+<text x="20" y="165" text-anchor="start" class="t t-s t-m">La IA ayuda</text>
+<line x1="210.0" y1="175" x2="210.0" y2="187" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d2-m)"/>
+<rect x="8" y="188" width="404" height="46" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="208" text-anchor="start" class="t t-b">4. Valorar: ¿importa?, ¿es seguro?</text>
+<text x="20" y="225" text-anchor="start" class="t t-s t-m">Persona, con apoyo de la IA</text>
+<line x1="210.0" y1="235" x2="210.0" y2="247" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d2-m)"/>
+<rect x="8" y="248" width="404" height="46" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="268" text-anchor="start" class="t t-b">5. Verificar la fuente original</text>
+<text x="20" y="285" text-anchor="start" class="t t-s t-m">Persona</text>
+<line x1="210.0" y1="295" x2="210.0" y2="307" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d2-m)"/>
+<rect x="8" y="308" width="404" height="46" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="328" text-anchor="start" class="t t-b">6. Registrar y llevar a la revisión</text>
+<text x="20" y="345" text-anchor="start" class="t t-s t-m">Persona</text>
+</svg></div><figcaption><b>Escaneo del entorno con IA en seis pasos.</b> De arriba abajo: definir el foco y las fuentes (persona); recolectar noticias, normas e informes, siempre con enlace (la IA ayuda); clasificar por factor del PESTEL (la IA ayuda); valorar si importa y si es seguro (persona con apoyo de la IA); verificar la fuente original (persona); y registrar y llevar a la revisión trimestral (persona). La columna de la derecha dice quién hace cada paso.</figcaption></figure><div class="prose"><ol class="steps"><li><span><b>Definir el foco y las fuentes.</b> Qué se vigila (el <b>tipo de cambio</b>, <i>exchange rate</i>, la regulación de alimentos, los precios del trigo) y dónde: el banco central, el diario oficial, los boletines de los gremios. Esta elección es de la persona, y es la que más cambia el resultado.</span></li><li><span><b>Recolectar con enlace.</b> La IA junta los textos y devuelve cada hallazgo con su enlace. Sin enlace, la noticia no entra.</span></li><li><span><b>Clasificar.</b> Cada hallazgo se asigna a un factor del PESTEL, a veces a dos. El laboratorio 1 te deja ver el mecanismo en pequeño.</span></li><li><span><b>Valorar.</b> ¿Importa para Alimentos Ejemplo? ¿Qué tan seguro es? Aquí entra el conocimiento del negocio.</span></li><li><span><b>Verificar</b> en la fuente original.</span></li><li><span><b>Registrar y llevar a la revisión trimestral</b> del capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/14-planificacion-adaptativa.html" target="_blank" rel="noopener">14</a>, donde las señales confirmadas se vuelven disparadores de planes de contingencia.</span></li></ol><p>El laboratorio siguiente tiene un clasificador sencillo, de diccionario de palabras, para que veas el mecanismo y también sus límites.</p></div><div class="lab" id="16-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Escáner de entorno: clasifica titulares por factor del PESTEL</h3></div><p class="hint">Hay diez titulares inventados de la región, pensados para Alimentos Ejemplo. El laboratorio los asigna a los factores del PESTEL según las palabras que reconoce (aparecen resaltadas) y cuenta cuántos titulares caen en cada factor. Mueve el umbral para decidir cuándo una noticia cuenta como perteneciente a dos factores. También puedes borrar los diez y pegar los tuyos, uno por línea. Fíjate en las noticias sin factor y en las que caen en dos: ahí está la diferencia entre ordenar y entender.</p><style>
+[id="16-lab-1"] [hidden]{display:none!important}
+[id="16-lab-1"] .pe16l1-ent{display:grid;gap:8px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:12px;min-width:0}
+[id="16-lab-1"] .pe16l1-ent label{display:grid;gap:4px;font:600 .88rem var(--f-display);color:var(--ink)}
+[id="16-lab-1"] .pe16l1-ent textarea{width:100%;box-sizing:border-box;min-height:150px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:.88rem/1.4 var(--f-body,inherit);resize:vertical}
+[id="16-lab-1"] .pe16l1-ent input[type=range]{width:100%;min-height:30px;accent-color:var(--accent)}
+[id="16-lab-1"] .pe16l1-acc{display:flex;flex-wrap:wrap;gap:8px}
+[id="16-lab-1"] .pe16l1-acc button{min-height:44px;padding:6px 12px}
+[id="16-lab-1"] .pe16l1-lista{display:grid;gap:8px}
+[id="16-lab-1"] .pe16l1-n{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px 10px;display:grid;gap:6px;min-width:0}
+[id="16-lab-1"] .pe16l1-n p{margin:0;font-size:.92rem;overflow-wrap:anywhere}
+[id="16-lab-1"] .pe16l1-n mark{background:var(--accent-soft);color:var(--ink);border-radius:3px;padding:0 2px}
+[id="16-lab-1"] .pe16l1-ch{display:flex;flex-wrap:wrap;gap:6px}
+[id="16-lab-1"] .pe16l1-ch span{border:1.5px solid var(--accent);border-radius:999px;padding:1px 10px;font:700 .78rem var(--f-display);color:var(--accent);background:var(--accent-soft)}
+[id="16-lab-1"] .pe16l1-ch span.dos{border-color:var(--warm);color:var(--warm);background:var(--warm-soft)}
+[id="16-lab-1"] .pe16l1-ch span.ninguno{border-color:var(--muted);color:var(--muted);background:var(--paper)}
+[id="16-lab-1"] .pe16l1-res{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px 12px;display:grid;gap:6px;min-width:0}
+[id="16-lab-1"] .pe16l1-b{display:grid;grid-template-columns:minmax(78px,110px) 1fr 24px;gap:8px;align-items:center;font-size:.86rem}
+[id="16-lab-1"] .pe16l1-b i{display:block;height:14px;border-radius:4px;background:var(--accent)}
+[id="16-lab-1"] .pe16l1-t{font:700 .74rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+</style>
+
+<div class="pe16l1-ent">
+  <label for="pe16l1-ta">Titulares (uno por línea, hasta doce). Los diez de ejemplo son inventados; puedes borrarlos y pegar los tuyos.</label>
+  <textarea id="pe16l1-ta" spellcheck="false"></textarea>
+  <label><span>Cuán cerca debe quedar el segundo factor para contar como doble: <b id="pe16l1-vu">50 %</b> del primero</span>
+    <input type="range" id="pe16l1-su" min="20" max="100" step="5" value="50" aria-label="Porcentaje del puntaje del primer factor que debe alcanzar el segundo"></label>
+  <div class="pe16l1-acc"><button type="button" id="pe16l1-ej">Volver a los diez de ejemplo</button></div>
+</div>
+
+<div class="pe16l1-lista" id="pe16l1-lista" aria-label="Titulares clasificados"></div>
+
+<div class="pe16l1-res">
+  <p class="pe16l1-t">Titulares por factor del PESTEL</p>
+  <div id="pe16l1-bars"></div>
+</div>
+
+<div class="readout texto" aria-live="polite" id="pe16l1-out"><span></span></div></div><div class="prose"><p>Un modelo de lenguaje real hace algo más fino que buscar palabras, porque lee la frase completa. Pero comparte el defecto de fondo: puede asignar mal una noticia con total seguridad. Por eso el paso 5 existe.</p></div></section>
+<section><h2>Resumir y comparar: leer planes nacionales, informes anuales y regulaciones con ayuda de un modelo de lenguaje</h2><div class="prose"><p>Un plan nacional de desarrollo tiene cientos de páginas. Un informe anual, decenas. Una regulación nueva, a veces, un texto largo y técnico. Para un equipo de planificación, resumir y comparar documentos es probablemente el uso más provechoso de la IA, y el que mejor se puede controlar, porque el documento original existe y se puede abrir.</p><p>Un buen pedido de resumen tiene cinco partes:</p><ul><li><b>El documento completo</b> (o el tramo que se quiere), pegado o adjuntado: la IA no debe «recordar» el texto, debe leerlo.</li><li><b>La pregunta concreta</b>: «¿Qué dice este plan sobre alimentos y agricultura?» rinde más que «resume».</li><li><b>La forma</b>: diez puntos, con la página de cada uno.</li><li><b>La orden de citar</b>: «cada punto con la página y una cita textual de una línea».</li><li><b>La salida honesta</b>: «si el documento no dice algo, escribe "no lo dice"; no completes con lo que sepas».</li></ul><p>Comparar es igual. Para ver qué cambió entre dos versiones de una regulación, se piden las diferencias en una tabla: tema, versión anterior, versión nueva, página de cada una. Después, una persona comprueba tres o cuatro filas contra los documentos. Si las tres o cuatro son correctas, la tabla es útil; si una falla, se revisa toda.</p><p>Hay límites que conviene conocer. Los documentos muy largos pueden no caber de una vez en la <b>ventana de contexto</b> (<i>context window</i>) del modelo, que es la cantidad máxima de texto que puede leer a la vez, y entonces la IA resume por tramos y pierde el hilo. Las tablas, los gráficos y los anexos escaneados se leen peor que el texto corrido. Y las cifras son lo primero que se altera: un 8,4 % se vuelve un 4,8 % sin que se note. El laboratorio 3 es justamente ese ejercicio.</p></div><div class="ml"><b>En la práctica</b><p>Un equipo de planificación de una empresa de consumo masivo usa un asistente para sacar, cada semestre, qué dice el plan nacional de desarrollo, el presupuesto público y las normas del sector sobre su industria. El asistente produce una ficha por documento con puntos, páginas y citas textuales. <b>Una persona abre cada cita</b> de las cinco decisiones más importantes antes de que la ficha entre al archivo del plan. El ahorro no es no leer: es que la lectura se concentra en lo que se va a usar.</p></div></section>
+<section><h2>Armar escenarios con IA: proponer incertidumbres, escribir historias y buscar lo que se pasó por alto</h2><div class="prose"><p>Los <b>escenarios</b> (<i>scenarios</i>) del capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/08-escenarios-shell.html" target="_blank" rel="noopener">8</a> se construyen con un taller y un método: elegir las <b>incertidumbres críticas</b> (<i>critical uncertainties</i>), las que más importan y menos se pueden predecir; cruzar dos de ellas en una matriz y escribir una historia para cada cuadrante. Alimentos Ejemplo cruzó tipo de cambio (estable o con devaluación fuerte) con apertura comercial (abierta o cerrada) y obtuvo cuatro historias: «Mercado abierto», «Casa protegida», «Exportar para vivir» y «Tormenta».</p><p>La IA puede ayudar en tres momentos, y en los tres es una colaboradora, no la dueña:</p></div><figure class="fig fig-flujo" id="16-diagrama-3"><div class="lienzo"><svg viewBox="0 0 420 448" role="img" aria-label="Quién hace qué al armar escenarios, en seis pasos alternados entre las personas, a la izquierda, y el asistente de IA, a la derecha. Las personas eligen el tema y las incertidumbres críticas; la IA propone otras que faltan; las personas eligen los dos ejes y los nombres; la IA escribe un borrador de cada historia; las personas corrigen con lo que saben del negocio; la IA busca lo que se pasó por alto. Lo que decide y corrige siempre es de las personas."><defs><marker id="p16d3-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/>
+</marker><marker id="p16d3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/>
+</marker><marker id="p16d3-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/>
+</marker><marker id="p16d3-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/>
+</marker></defs><text x="101" y="20" text-anchor="middle" class="t t-b">Personas</text>
+<text x="319" y="20" text-anchor="middle" class="t t-b">Asistente de IA</text>
+<rect x="8" y="32" width="186" height="54" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="54" text-anchor="start" class="t t-b">1</text>
+<text x="38" y="54" text-anchor="start" class="t">Eligen el tema y las</text>
+<text x="38" y="70" text-anchor="start" class="t">incertidumbres críticas</text>
+<rect x="226" y="102" width="186" height="54" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="238" y="124" text-anchor="start" class="t t-b">2</text>
+<text x="256" y="124" text-anchor="start" class="t">Proponen otras</text>
+<text x="256" y="140" text-anchor="start" class="t">que faltan</text>
+<line x1="195" y1="72" x2="225" y2="116" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d3-m)"/>
+<rect x="8" y="172" width="186" height="54" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="194" text-anchor="start" class="t t-b">3</text>
+<text x="38" y="194" text-anchor="start" class="t">Eligen los dos ejes</text>
+<text x="38" y="210" text-anchor="start" class="t">y los nombres</text>
+<line x1="225" y1="142" x2="195" y2="186" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d3-m)"/>
+<rect x="226" y="242" width="186" height="54" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="238" y="264" text-anchor="start" class="t t-b">4</text>
+<text x="256" y="264" text-anchor="start" class="t">Escriben un borrador</text>
+<text x="256" y="280" text-anchor="start" class="t">de cada historia</text>
+<line x1="195" y1="212" x2="225" y2="256" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d3-m)"/>
+<rect x="8" y="312" width="186" height="54" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="334" text-anchor="start" class="t t-b">5</text>
+<text x="38" y="334" text-anchor="start" class="t">Corrigen con lo que</text>
+<text x="38" y="350" text-anchor="start" class="t">saben del negocio</text>
+<line x1="225" y1="282" x2="195" y2="326" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d3-m)"/>
+<rect x="226" y="382" width="186" height="54" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="238" y="404" text-anchor="start" class="t t-b">6</text>
+<text x="256" y="404" text-anchor="start" class="t">Buscan lo que se</text>
+<text x="256" y="420" text-anchor="start" class="t">pasó por alto</text>
+<line x1="195" y1="352" x2="225" y2="396" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d3-m)"/>
+</svg></div><figcaption><b>Quién hace qué al armar escenarios.</b> Seis pasos alternados. Las personas eligen el tema y las incertidumbres críticas; la IA propone otras que faltan; las personas eligen los dos ejes y los nombres; la IA escribe un borrador de cada historia; las personas corrigen con lo que saben del negocio; la IA busca lo que se pasó por alto. Lo que decide y corrige siempre es de las personas.</figcaption></figure><div class="prose"><ul><li><b>Proponer incertidumbres.</b> Después del taller, se le pasa la lista y se le pide: «¿qué incertidumbres importantes para un fabricante de alimentos en un país latinoamericano no están en esta lista?». Sirve para detectar puntos ciegos, por ejemplo cambios de hábitos de compra o una norma sanitaria. Pero lo que propone es una lista de candidatas, no la verdad.</li><li><b>Escribir las historias.</b> Con los ejes y la descripción de cada cuadrante, la IA redacta un borrador de la historia de 2031 de «Tormenta». Es un ahorro real: pasar de la hoja en blanco a un texto que se corrige. Ese texto tiene que pasar por quienes conocen el negocio, que descubrirán lo que es inverosímil.</li><li><b>Buscar lo que se pasó por alto.</b> Se le pide que critique: «¿qué supuesto de esta historia es más débil?», «¿qué señal nos avisaría con anticipación de que estamos en este escenario?». Funciona como el abogado del diablo.</li></ul><p>Hay un riesgo propio de este uso. Los modelos tienden a producir historias genéricas y simétricas, con cuatro escenarios parecidos entre sí y un desenlace conveniente. Un escenario útil incomoda: obliga a una decisión que sin él no se tomaría. Si las cuatro historias suenan razonables y ninguna asusta, el trabajo no está terminado. Y la IA no sabe lo que tú sabes de tus clientes, tu planta y tu familia propietaria.</p></div></section>
+<section><h2>Simulación y pronóstico: modelos de series de tiempo, simulación de Monte Carlo y sus límites con pocos datos</h2><div class="prose"><p>Hay dos herramientas numéricas que se suelen asociar con la IA. La primera es el <b>pronóstico con series de tiempo</b> (<i>time series forecasting</i>): una <b>serie de tiempo</b> (<i>time series</i>) es una lista de valores ordenados en el tiempo, como las ventas mensuales, y los modelos buscan patrones (tendencia, estacionalidad) para proyectarlos. Los clásicos son la <b>suavización exponencial</b> (<i>exponential smoothing</i>) y los modelos <b>ARIMA</b> (<i>AutoRegressive Integrated Moving Average</i>, autorregresivos integrados de media móvil), que explica el libro abierto de Hyndman y Athanasopoulos (<a href="https://otexts.com/fpp3/" target="_blank" rel="noopener">Forecasting: Principles and Practice</a>). Desde 2024 también hay <b>modelos fundacionales</b> (<i>foundation models</i>, modelos grandes entrenados con muchísimos datos y reutilizables sin volver a entrenarlos) para series de tiempo que se aplican sin entrenarlos de nuevo, como Chronos (<a href="https://arxiv.org/abs/2403.07815" target="_blank" rel="noopener">artículo</a>). El capítulo <a href="https://aaramirez.github.io/analitica-de-negocio/13-prediccion-sencilla.html" target="_blank" rel="noopener">13 de «Analítica de datos para el negocio»</a> enseña la predicción sencilla.</p><p>Hay un límite que el pronóstico de series no resuelve en América Latina. El tipo de cambio es el supuesto que más duele y el que peor se predice. En 1983, Richard Meese y Kenneth Rogoff mostraron que un modelo ingenuo, que supone que el tipo de cambio de mañana es el de hoy, predecía los tipos de cambio de las grandes monedas tan bien como los modelos económicos de la época, a horizontes de uno a doce meses (<a href="https://users.ssc.wisc.edu/~behansen/390/MeeseRogoff.pdf" target="_blank" rel="noopener">Meese y Rogoff, 1983</a>). Es un resultado muy discutido y revisado desde entonces, pero la lección práctica sigue en pie: <b>no se predice el tipo de cambio; se prepara el plan para un rango de valores</b>.</p><p>Para eso sirve la segunda herramienta: la <b>simulación de Monte Carlo</b> (<i>Monte Carlo simulation</i>). Su idea es la de ensayar un partido 5.000 veces antes de jugarlo. En lugar de calcular el presupuesto con un solo valor de cada supuesto, se hace así:</p><ol class="steps"><li><span>Para cada incertidumbre se describe un rango de valores posibles y qué tan probable es cada uno (por ejemplo, que el tipo de cambio ronde los 1.050 pesos con una variación típica de 10 %).</span></li><li><span>Se sortea un valor de cada una, se calcula el EBITDA con la fórmula del presupuesto y se anota el resultado. Esto es un «año posible».</span></li><li><span>Se repite 5.000 veces y se mira cómo quedan distribuidos los resultados.</span></li></ol><p>El método nació en los años cuarenta entre los científicos de Los Alamos; el primer artículo que lleva su nombre, de Metropolis y Ulam, es de 1949: Metropolis y Ulam, «The Monte Carlo Method», <i>Journal of the American Statistical Association</i> 44(247), 1949 (DOI, <i>Digital Object Identifier</i>, <code>10.1080/01621459.1949.10483310</code>; la <a href="https://es.wikipedia.org/wiki/M%C3%A9todo_de_Montecarlo" target="_blank" rel="noopener">página de Wikipedia sobre el método de Montecarlo</a> cuenta su historia).</p></div><figure class="fig fig-esquema" id="16-diagrama-4"><div class="lienzo"><svg viewBox="0 0 420 428" role="img" aria-label="El Monte Carlo del presupuesto 2027, de arriba abajo. Arriba, tres incertidumbres de entrada: tipo de cambio, inflación y ventas, cada una con su campana de valores posibles. En el centro, los 5.000 sorteos: cada uno es un año posible y se calcula su EBITDA. Abajo, el histograma de los resultados, de 8 a 40 millones de dólares, con la meta de 20 millones marcada: los años en naranja, a la izquierda de la línea, son los que no la cumplen, unos 32 de cada 100."><defs><marker id="p16d4-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/>
+</marker><marker id="p16d4-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/>
+</marker><marker id="p16d4-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/>
+</marker><marker id="p16d4-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/>
+</marker></defs><rect x="8" y="8" width="128" height="76" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="72" y="27" text-anchor="middle" class="t t-b">Tipo de cambio</text>
+<polyline points="24.0,74.7 28.8,73.6 33.6,71.9 38.4,69.5 43.2,66.3 48.0,62.3 52.8,57.8 57.6,53.4 62.4,49.5 67.2,46.9 72.0,46.0 76.8,46.9 81.6,49.5 86.4,53.4 91.2,57.8 96.0,62.3 100.8,66.3 105.6,69.5 110.4,71.9 115.2,73.6 120.0,74.7" style="fill:none;stroke:var(--warm);stroke-width:2"/>
+<line x1="72" y1="86" x2="170" y2="106" class="ln" style="stroke:var(--warm);stroke-width:1.8" marker-end="url(#p16d4-w)"/>
+<rect x="146" y="8" width="128" height="76" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="210" y="27" text-anchor="middle" class="t t-b">Inflación</text>
+<polyline points="162.0,74.7 166.8,73.6 171.6,71.9 176.4,69.5 181.2,66.3 186.0,62.3 190.8,57.8 195.6,53.4 200.4,49.5 205.2,46.9 210.0,46.0 214.8,46.9 219.6,49.5 224.4,53.4 229.2,57.8 234.0,62.3 238.8,66.3 243.6,69.5 248.4,71.9 253.2,73.6 258.0,74.7" style="fill:none;stroke:var(--warm);stroke-width:2"/>
+<line x1="210" y1="86" x2="210" y2="106" class="ln" style="stroke:var(--warm);stroke-width:1.8" marker-end="url(#p16d4-w)"/>
+<rect x="284" y="8" width="128" height="76" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="348" y="27" text-anchor="middle" class="t t-b">Ventas</text>
+<polyline points="300.0,74.7 304.8,73.6 309.6,71.9 314.4,69.5 319.2,66.3 324.0,62.3 328.8,57.8 333.6,53.4 338.4,49.5 343.2,46.9 348.0,46.0 352.8,46.9 357.6,49.5 362.4,53.4 367.2,57.8 372.0,62.3 376.8,66.3 381.6,69.5 386.4,71.9 391.2,73.6 396.0,74.7" style="fill:none;stroke:var(--warm);stroke-width:2"/>
+<line x1="348" y1="86" x2="250" y2="106" class="ln" style="stroke:var(--warm);stroke-width:1.8" marker-end="url(#p16d4-w)"/>
+<rect x="8" y="108" width="404" height="56" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="210" y="130" text-anchor="middle" class="t t-b">5.000 sorteos</text>
+<text x="210" y="148" text-anchor="middle" class="t t-s">Cada uno es un año posible y se calcula su EBITDA</text>
+<line x1="210" y1="166" x2="210" y2="186" class="ln" style="stroke:var(--accent);stroke-width:1.8" marker-end="url(#p16d4-a)"/>
+<text x="210" y="198" text-anchor="middle" class="t t-b">EBITDA 2027 (US$ M)</text>
+<rect x="22.0" y="343.7" width="22.1" height="0.6" style="fill:var(--warm);opacity:.85"/>
+<rect x="45.6" y="343.4" width="22.1" height="0.6" style="fill:var(--warm);opacity:.85"/>
+<rect x="69.2" y="340.2" width="22.1" height="3.8" style="fill:var(--warm);opacity:.85"/>
+<rect x="92.8" y="324.5" width="22.1" height="19.5" style="fill:var(--warm);opacity:.85"/>
+<rect x="116.4" y="296.1" width="22.1" height="47.9" style="fill:var(--warm);opacity:.85"/>
+<rect x="140.0" y="261.7" width="22.1" height="82.3" style="fill:var(--warm);opacity:.85"/>
+<rect x="163.6" y="244.0" width="22.1" height="100.0" style="fill:var(--accent);opacity:.85"/>
+<rect x="187.2" y="254.0" width="22.1" height="90.0" style="fill:var(--accent);opacity:.85"/>
+<rect x="210.8" y="278.9" width="22.1" height="65.1" style="fill:var(--accent);opacity:.85"/>
+<rect x="234.4" y="305.7" width="22.1" height="38.3" style="fill:var(--accent);opacity:.85"/>
+<rect x="258.0" y="325.1" width="22.1" height="18.9" style="fill:var(--accent);opacity:.85"/>
+<rect x="281.6" y="337.3" width="22.1" height="6.7" style="fill:var(--accent);opacity:.85"/>
+<rect x="305.2" y="340.9" width="22.1" height="3.1" style="fill:var(--accent);opacity:.85"/>
+<rect x="328.8" y="343.3" width="22.1" height="0.7" style="fill:var(--accent);opacity:.85"/>
+<rect x="352.4" y="343.7" width="22.1" height="0.6" style="fill:var(--accent);opacity:.85"/>
+<rect x="376.0" y="343.7" width="22.1" height="0.6" style="fill:var(--accent);opacity:.85"/>
+<line x1="22" y1="344" x2="399" y2="344" class="ln" style="stroke:var(--muted);stroke-width:1.4"/>
+<line x1="163.6" y1="238" x2="163.6" y2="344" style="stroke:var(--ink);stroke-width:1.6;stroke-dasharray:5 4"/>
+<text x="163.60000000000002" y="232" text-anchor="middle" class="t t-b">Meta 20</text>
+<text x="22.0" y="360" text-anchor="middle" class="t t-s t-m">8</text>
+<text x="116.4" y="360" text-anchor="middle" class="t t-s t-m">16</text>
+<text x="210.8" y="360" text-anchor="middle" class="t t-s t-m">24</text>
+<text x="305.20000000000005" y="360" text-anchor="middle" class="t t-s t-m">32</text>
+<text x="399.6" y="360" text-anchor="middle" class="t t-s t-m">40</text>
+<rect x="8" y="372" width="404" height="46" rx="8" class="caja"/>
+<text x="210" y="392" text-anchor="middle" class="t">Resultado: unos 32 de cada 100 años quedan</text>
+<text x="210" y="409" text-anchor="middle" class="t">debajo de la meta (en naranja).</text>
+</svg></div><figcaption><b>El Monte Carlo del presupuesto 2027.</b> A la izquierda, tres incertidumbres de entrada: tipo de cambio, inflación y ventas, cada una con su campana de valores posibles. En el centro, los 5.000 sorteos: cada uno es un año posible y se calcula su EBITDA. A la derecha, el histograma de los resultados con la meta de 20 millones marcada: los años en naranja, a la izquierda de la línea, son los que no la cumplen.</figcaption></figure><div class="prose"><p>Alimentos Ejemplo parte del caso base de los capítulos 13 y 14: precio y costos en pesos suben con la inflación, los costos variables siguen al volumen y los costos en dólares suben 2,5 % (el capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/13-del-plan-al-presupuesto.html" target="_blank" rel="noopener">13</a> detalla el modelo). Con la inflación de 7 %, el tipo de cambio de 1.050 y el volumen en +3 %, el EBITDA da 21,78 millones. La simulación mueve esos tres supuestos.</p></div><div class="lab" id="16-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Monte Carlo del plan: ¿qué probabilidad hay de no llegar a la meta?</h3></div><p class="hint">Tres deslizadores fijan cuánto puede variar el tipo de cambio, la inflación y el volumen de ventas; un cuarto dice cuánto se mueven juntas la devaluación y la inflación, y el último fija la meta de EBITDA. El laboratorio sortea 5.000 años posibles y dibuja la distribución del EBITDA, con la mediana, el rango del 80 % de los años y la probabilidad de no cumplir la meta. Abajo, una barra por incertidumbre muestra cuál pesa más. Prueba el botón «caso base» y compara con el presupuesto de un solo número, y mira el aviso de falsa precisión.</p><style>
+[id="16-lab-2"] [hidden]{display:none!important}
+[id="16-lab-2"] .pe16l2-ctl{display:grid;gap:8px 18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));border:1px solid var(--line);border-radius:10px;background:var(--card);padding:12px;min-width:0}
+[id="16-lab-2"] .pe16l2-ctl label{display:grid;gap:2px;font:600 .86rem var(--f-display);color:var(--ink);min-width:0}
+[id="16-lab-2"] .pe16l2-ctl input[type=range]{width:100%;min-height:30px;accent-color:var(--accent)}
+[id="16-lab-2"] .pe16l2-acc{display:flex;flex-wrap:wrap;gap:8px}
+[id="16-lab-2"] .pe16l2-acc button{min-height:44px;padding:6px 12px}
+[id="16-lab-2"] .pe16l2-svg{width:100%;max-width:640px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:6px;box-sizing:border-box}
+[id="16-lab-2"] .pe16l2-svg svg{display:block;width:100%;height:auto;font-family:var(--f-display)}
+[id="16-lab-2"] .pe16l2-kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:8px}
+[id="16-lab-2"] .pe16l2-kp div{border:1px solid var(--line);border-radius:8px;background:var(--card);padding:6px 8px;display:grid;gap:2px;font-size:.84rem;color:var(--muted);min-width:0}
+[id="16-lab-2"] .pe16l2-kp b{font:700 1.1rem var(--f-display);color:var(--ink)}
+[id="16-lab-2"] .pe16l2-kp div.w b{color:var(--warm)}
+[id="16-lab-2"] .pe16l2-peso{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px 12px;display:grid;gap:6px;min-width:0}
+[id="16-lab-2"] .pe16l2-b{display:grid;grid-template-columns:minmax(86px,120px) 1fr 54px;gap:8px;align-items:center;font-size:.86rem}
+[id="16-lab-2"] .pe16l2-b i{display:block;height:14px;border-radius:4px;background:var(--accent)}
+[id="16-lab-2"] .pe16l2-t{font:700 .74rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+</style>
+
+<div class="pe16l2-ctl" role="group" aria-label="Incertidumbres del presupuesto 2027">
+  <label><span>Tipo de cambio (1.050 pesos por dólar de partida): variación típica <b id="pe16l2-v0"></b></span><input type="range" id="pe16l2-s0" min="0" max="25" step="1" value="10" aria-label="Variación típica del tipo de cambio en porcentaje"></label>
+  <label><span>Inflación (7 % de partida): variación típica <b id="pe16l2-v1"></b></span><input type="range" id="pe16l2-s1" min="0" max="6" step="0.5" value="2.5" aria-label="Variación típica de la inflación en puntos porcentuales"></label>
+  <label><span>Volumen de ventas (+3 % de partida): variación típica <b id="pe16l2-v2"></b></span><input type="range" id="pe16l2-s2" min="0" max="8" step="0.5" value="3" aria-label="Variación típica del volumen en puntos porcentuales"></label>
+  <label><span>Cuánto se mueven juntas la devaluación y la inflación: <b id="pe16l2-v3"></b></span><input type="range" id="pe16l2-s3" min="0" max="90" step="10" value="50" aria-label="Relación entre devaluación e inflación, de 0 a 90 por ciento"></label>
+  <label><span>Meta de EBITDA: <b id="pe16l2-v4"></b></span><input type="range" id="pe16l2-s4" min="14" max="24" step="0.5" value="20" aria-label="Meta de EBITDA en millones de dólares"></label>
+</div>
+<div class="pe16l2-acc"><button type="button" id="pe16l2-ca">Caso base: sin incertidumbre (21,78 M)</button><button type="button" id="pe16l2-re">Valores de partida</button></div>
+
+<div class="pe16l2-svg"><svg id="pe16l2-g" viewBox="0 0 340 230" role="img" aria-label="Histograma de 5.000 EBITDA simulados para 2027, con la meta y la mediana marcadas"></svg></div>
+
+<div class="pe16l2-kp" id="pe16l2-kp"></div>
+
+<div class="pe16l2-peso">
+  <p class="pe16l2-t">¿Qué incertidumbre pesa más? Dispersión del EBITDA (US$ M) si solo se mueve esa</p>
+  <div id="pe16l2-pb"></div>
+</div>
+
+<div class="readout texto" aria-live="polite" id="pe16l2-out"><span></span></div></div><div class="prose"><p>Con los valores de partida del laboratorio (variación típica de 10 % en el tipo de cambio, 2,5 puntos en la inflación y 3 puntos en el volumen), el resultado es este: una mediana cercana a 21,6 millones, un rango del 80 % de los años entre 17,2 y 26,9 millones, y una probabilidad de <b>32 %</b> de quedar por debajo de 20 millones. Casi toda la dispersión viene del tipo de cambio. Ese es el mensaje para Ricardo: el caso base de 21,78 es un año posible entre muchos, y uno de cada tres años posibles queda debajo de los 20 millones.</p><p>Cuatro límites que siempre hay que decir en voz alta:</p><ul><li><b>Con pocos datos no se conoce la dispersión.</b> El número «10 %» es un juicio apoyado en unos años de historia. El laboratorio lo muestra: con una incertidumbre 30 % menor o mayor, la probabilidad se mueve varios puntos. Importa más el orden de magnitud que el decimal.</li><li><b>Los saltos no entran bien.</b> Una devaluación de 20 % de un día para otro, como la del capítulo <a href="https://aaramirez.github.io/planificacion-estrategica/02-inflacion-y-tipo-de-cambio.html" target="_blank" rel="noopener">2</a>, es más frecuente en la región de lo que una campana suave sugiere. Para eso están los casos de estrés y los disparadores.</li><li><b>El modelo es el que escribiste.</b> Si olvidaste que los precios no siempre suben con la inflación completa (el <b>traspaso</b>, <i>pass-through</i>), la simulación lo ignora con la misma convicción.</li><li><b>Que sean 5.000 sorteos no vuelve precisa la respuesta.</b> Los sorteos reducen el ruido del cálculo, no la ignorancia sobre el mundo.</li></ul><p>Para otras técnicas de decisión bajo incertidumbre y simulación, el curso <a href="https://aaramirez.github.io/investigacion-de-operaciones/12-decisiones-bajo-incertidumbre.html" target="_blank" rel="noopener">«Investigación de operaciones»</a> las desarrolla; si quieres armar una calculadora como esta, el curso <a href="https://aaramirez.github.io/artefactos-en-claude/" target="_blank" rel="noopener">«Artefactos interactivos en Claude»</a> enseña a construir simuladores.</p></div></section>
+<section><h2>Riesgos: alucinaciones, sesgos de datos del norte global, confidencialidad de la información de la empresa y falsa precisión</h2><div class="prose"><p>Los riesgos de usar IA para planificar son cuatro, y cada uno tiene un control concreto:</p></div><figure class="fig fig-esquema" id="16-diagrama-6"><div class="lienzo"><svg viewBox="0 0 420 304" role="img" aria-label="Cuatro riesgos y su control. Alucinación: el asistente inventa cifras o citas; el control es pedir la cita con página y abrirla. Sesgo del norte global: sabe más del norte que de la región; el control es dar fuentes regionales. Confidencialidad: lo que pegas sale de la empresa; el control es no pegar datos internos. Falsa precisión: un número con decimales parece exacto; el control es mostrar rangos y supuestos."><defs><marker id="p16d6-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/>
+</marker><marker id="p16d6-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/>
+</marker><marker id="p16d6-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/>
+</marker><marker id="p16d6-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/>
+</marker></defs><rect x="8" y="8" width="404" height="66" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="20" y="28" text-anchor="start" class="t t-b">Alucinación</text>
+<text x="20" y="47" text-anchor="start" class="t">El asistente inventa cifras o citas.</text>
+<text x="20" y="65" text-anchor="start" class="t t-b">Control: pedir la cita con página y abrirla.</text>
+<rect x="8" y="82" width="404" height="66" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="102" text-anchor="start" class="t t-b">Sesgo del norte global</text>
+<text x="20" y="121" text-anchor="start" class="t">Sabe más del norte que de la región.</text>
+<text x="20" y="139" text-anchor="start" class="t t-b">Control: dar fuentes regionales.</text>
+<rect x="8" y="156" width="404" height="66" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="20" y="176" text-anchor="start" class="t t-b">Confidencialidad</text>
+<text x="20" y="195" text-anchor="start" class="t">Lo que pegas sale de la empresa.</text>
+<text x="20" y="213" text-anchor="start" class="t t-b">Control: no pegar datos internos.</text>
+<rect x="8" y="230" width="404" height="66" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="250" text-anchor="start" class="t t-b">Falsa precisión</text>
+<text x="20" y="269" text-anchor="start" class="t">Un número con decimales parece exacto.</text>
+<text x="20" y="287" text-anchor="start" class="t t-b">Control: mostrar rangos y supuestos.</text>
+</svg></div><figcaption><b>Cuatro riesgos y su control.</b> Alucinación: el asistente inventa cifras o citas; el control es pedir la cita con página y abrirla. Sesgo del norte global: sabe más del norte que de la región; el control es darle fuentes regionales. Confidencialidad: lo que pegas sale de la empresa; el control es no pegar datos internos. Falsa precisión: un número con decimales parece exacto; el control es mostrar rangos y supuestos.</figcaption></figure><div class="prose"><p><b>Alucinaciones</b> (<i>hallucinations</i>): el modelo produce texto fluido pero falso o sin respaldo en la fuente. Es un fenómeno estudiado y se describe en la literatura técnica (<a href="https://arxiv.org/abs/2202.03629" target="_blank" rel="noopener">Ji y otros, 2023, «Survey of Hallucination in Natural Language Generation»</a>). En planificación aparece como una cifra cambiada, una cita que no existe o un «según el informe» que el informe no dice. El control es pedir cita con página y abrirla.</p><p><b>Sesgo de los datos</b>: los modelos aprenden de un texto que viene sobre todo de ciertos países y lenguas. Lo que saben de la región, de su informalidad, de sus tipos de cambio y de sus regulaciones suele ser menos detallado y más propenso a copiar la lógica de economías del norte global, donde la informalidad pesa poco y el crédito es barato. Una respuesta que suena a manual de un país rico puede no aplicarse al tuyo. El control es dar fuentes regionales (la CEPAL, Comisión Económica para América Latina y el Caribe, o el banco central de tu país) y preguntar qué falta.</p><p><b>Confidencialidad</b>: todo lo que se pega en un asistente se envía a un servicio externo, con las condiciones de uso de cada proveedor, que cambian. El plan a cinco años, los márgenes por producto y las listas de clientes son información que la empresa no debe pegar en una cuenta personal. El control es una política escrita: qué se puede pegar (documentos públicos), qué no (datos internos) y con qué cuenta. La regla de este curso: las prácticas usan documentos públicos y nunca datos de tu empresa.</p><p><b>Falsa precisión</b>: una respuesta con «32,4 %» parece más sólida que «alrededor de un tercio». Pasa con la simulación y con el pronóstico. El control es mostrar siempre un rango, el supuesto más débil y lo que no se sabe. Para ordenar los riesgos de la IA en una organización existe además un marco voluntario del Instituto Nacional de Estándares y Tecnología de EE. UU. (<a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST, marco de gestión de riesgos de IA</a>).</p><p>El laboratorio 3 pone en práctica el control más importante: leer un resumen generado con IA y comprobar, afirmación por afirmación, si la fuente la respalda.</p></div><div class="lab" id="16-lab-3"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Verifica la afirmación: ¿qué tan confiable es este resumen?</h3></div><p class="hint">A la izquierda hay un informe económico ficticio de seis párrafos y, debajo, el resumen que escribió un asistente con nueve afirmaciones; el asistente dice tener un 94 % de confianza. Para cada afirmación, toca «Ver el párrafo» para resaltar la fuente que cita y marca si está «Respaldada» o «Sin fuente». Cuando termines, «Revisar mis marcas» te dice qué acertaste, el tipo de defecto de cada afirmación y el puntaje real de confianza del resumen, que compararás con el que decía el asistente.</p><style>
+[id="16-lab-3"] [hidden]{display:none!important}
+[id="16-lab-3"] .pe16l3-t{font:700 .74rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+[id="16-lab-3"] .pe16l3-src{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:10px 12px;display:grid;gap:6px;min-width:0}
+[id="16-lab-3"] .pe16l3-src p{margin:0;font-size:.88rem;padding:4px 8px;border-left:4px solid var(--line);border-radius:4px;overflow-wrap:anywhere}
+[id="16-lab-3"] .pe16l3-src p.on{border-left-color:var(--accent);background:var(--accent-soft)}
+[id="16-lab-3"] .pe16l3-conf{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px 12px}
+[id="16-lab-3"] .pe16l3-conf b{font:700 1.3rem var(--f-display)}
+[id="16-lab-3"] .pe16l3-conf span{font-size:.86rem;color:var(--muted)}
+[id="16-lab-3"] .pe16l3-lista{display:grid;gap:8px}
+[id="16-lab-3"] .pe16l3-a{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px 10px;display:grid;gap:6px;min-width:0}
+[id="16-lab-3"] .pe16l3-a.bien{border-color:var(--good)}
+[id="16-lab-3"] .pe16l3-a.mal{border-color:var(--warm)}
+[id="16-lab-3"] .pe16l3-a p{margin:0;font-size:.92rem;overflow-wrap:anywhere}
+[id="16-lab-3"] .pe16l3-bt{display:flex;flex-wrap:wrap;gap:6px}
+[id="16-lab-3"] .pe16l3-bt button{min-height:44px;padding:6px 10px}
+[id="16-lab-3"] .pe16l3-fb{font-size:.86rem;margin:0}
+[id="16-lab-3"] .pe16l3-fb.bien{color:var(--good);font-weight:700}
+[id="16-lab-3"] .pe16l3-fb.mal{color:var(--warm);font-weight:700}
+[id="16-lab-3"] .pe16l3-acc{display:flex;flex-wrap:wrap;gap:8px}
+[id="16-lab-3"] .pe16l3-acc button{min-height:44px;padding:6px 12px}
+</style>
+
+<div class="pe16l3-src">
+  <p class="pe16l3-t">La fuente: informe económico ficticio, tercer trimestre de 2026</p>
+  <p id="pe16l3-p1"><b>Párr. 1.</b> En el tercer trimestre de 2026 la economía creció 2,1 % frente al mismo trimestre de 2025. El consumo de los hogares fue el componente que más aportó.</p>
+  <p id="pe16l3-p2"><b>Párr. 2.</b> La inflación anual cerró septiembre en 8,4 %, por encima del rango meta del banco central (3 a 5 %). Los alimentos subieron más que el promedio.</p>
+  <p id="pe16l3-p3"><b>Párr. 3.</b> El banco central mantuvo su tasa de política en 9,0 % en su reunión de agosto y señaló que no prevé recortes antes de 2027.</p>
+  <p id="pe16l3-p4"><b>Párr. 4.</b> El peso se depreció 6,0 % frente al dólar entre enero y septiembre. Las reservas internacionales equivalen a cinco meses de importaciones.</p>
+  <p id="pe16l3-p5"><b>Párr. 5.</b> El desempleo urbano fue de 7,2 %. Según la encuesta de hogares, el 54 % de los ocupados trabaja en el sector informal.</p>
+  <p id="pe16l3-p6"><b>Párr. 6.</b> Para 2027 el informe prevé un crecimiento de entre 1,8 % y 2,4 %, sujeto a los precios de las materias primas y a las elecciones presidenciales de 2028.</p>
+</div>
+
+<div class="pe16l3-conf" aria-live="polite">
+  <div><b id="pe16l3-c0">94 %</b> <span>confianza que el asistente dice tener</span></div>
+  <div><b id="pe16l3-c1">—</b> <span id="pe16l3-c1t">tu puntaje: marca las afirmaciones</span></div>
+</div>
+
+<p class="pe16l3-t">El resumen que escribió el asistente: marca cada afirmación</p>
+<div class="pe16l3-lista" id="pe16l3-lista"></div>
+
+<div class="pe16l3-acc"><button type="button" id="pe16l3-rev">Revisar mis marcas</button><button type="button" id="pe16l3-rst">Empezar de nuevo</button></div>
+<div class="readout texto" aria-live="polite" id="pe16l3-out"><span></span></div></div></section>
+<section><h2>Un flujo de trabajo con control humano: cómo pedir, cómo verificar y qué registrar («Plataforma agéntica empresarial» a fondo)</h2><div class="prose"><p>Con las secciones anteriores se arma un flujo de trabajo que se puede repetir. Tiene cinco pasos y cada uno tiene un responsable:</p></div><figure class="fig fig-flujo" id="16-diagrama-5"><div class="lienzo"><svg viewBox="0 0 420 304" role="img" aria-label="Flujo con control humano, de arriba abajo. Uno, la persona pregunta con contexto y fuentes dadas. Dos, el asistente responde con citas y dice lo que no sabe. Tres, la persona verifica cifras y citas en la fuente original. Cuatro, la persona registra el pedido, el modelo, la fecha, las fuentes y quién verificó. Cinco, la persona decide y firma. Una flecha punteada vuelve del paso tres al uno cuando la verificación no cuadra: volver a pedir."><defs><marker id="p16d5-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/>
+</marker><marker id="p16d5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/>
+</marker><marker id="p16d5-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/>
+</marker><marker id="p16d5-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/>
+</marker></defs><rect x="8" y="8" width="366" height="46" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="28" text-anchor="start" class="t t-b">1. Pregunta con contexto y fuentes</text>
+<text x="20" y="45" text-anchor="start" class="t t-s t-m">Persona</text>
+<line x1="191.0" y1="55" x2="191.0" y2="67" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d5-m)"/>
+<rect x="8" y="68" width="366" height="46" rx="8" class="caja" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.6"/>
+<text x="20" y="88" text-anchor="start" class="t t-b">2. Responde con citas y dice lo que no sabe</text>
+<text x="20" y="105" text-anchor="start" class="t t-s t-m">Asistente</text>
+<line x1="191.0" y1="115" x2="191.0" y2="127" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d5-m)"/>
+<rect x="8" y="128" width="366" height="46" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="148" text-anchor="start" class="t t-b">3. Verifica cifras y citas en la fuente</text>
+<text x="20" y="165" text-anchor="start" class="t t-s t-m">Persona</text>
+<line x1="191.0" y1="175" x2="191.0" y2="187" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d5-m)"/>
+<rect x="8" y="188" width="366" height="46" rx="8" class="caja" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="20" y="208" text-anchor="start" class="t t-b">4. Registra pedido, modelo, fecha y fuentes</text>
+<text x="20" y="225" text-anchor="start" class="t t-s t-m">Persona</text>
+<line x1="191.0" y1="235" x2="191.0" y2="247" class="ln" style="stroke:var(--muted);stroke-width:1.8" marker-end="url(#p16d5-m)"/>
+<rect x="8" y="248" width="366" height="46" rx="8" class="caja" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.6"/>
+<text x="20" y="268" text-anchor="start" class="t t-b">5. Decide y firma</text>
+<text x="20" y="285" text-anchor="start" class="t t-s t-m">Persona</text>
+<path d="M374 151 H392 V31 H376" class="ln" style="fill:none;stroke:var(--warm);stroke-width:1.8;stroke-dasharray:5 4" marker-end="url(#p16d5-w)"/>
+<text x="406" y="91.0" text-anchor="middle" class="t t-s t-m" style="transform:rotate(-90deg);transform-box:fill-box;transform-origin:center">No cuadra: volver a pedir</text>
+</svg></div><figcaption><b>Flujo con control humano.</b> De arriba abajo: la persona pregunta con contexto y fuentes dadas; el asistente responde con citas y dice lo que no sabe; la persona verifica cifras y citas en la fuente original; la persona registra el pedido, el modelo, la fecha, las fuentes y quién verificó; y la persona decide y firma. Una flecha punteada vuelve del paso 3 al 1 cuando la verificación no cuadra.</figcaption></figure><div class="prose"><ol class="steps"><li><span><b>Pedir bien.</b> Con contexto («soy el equipo de planificación de un fabricante de alimentos»), el documento o la fuente, el formato y la orden de citar y de decir «no lo dice».</span></li><li><span><b>Recibir con citas.</b> Una respuesta sin cita no es una respuesta utilizable para el plan.</span></li><li><span><b>Verificar.</b> Se abren las citas de lo que se va a usar: las cifras, las fechas, los nombres, y lo que mueve una decisión. No hace falta verificar todo con la misma intensidad, sino en proporción a lo que está en juego.</span></li><li><span><b>Registrar.</b> Una ficha corta con el pedido, el nombre y la versión del modelo, la fecha, las fuentes, lo que se verificó y quién lo hizo. Si dentro de un año alguien pregunta de dónde salió un supuesto, la respuesta existe.</span></li><li><span><b>Decidir.</b> Una persona, con nombre, que responde por la decisión.</span></li></ol><p>Cuando el trabajo se repite todos los meses, este flujo se puede automatizar: un <b>agente de IA</b> (un programa que ejecuta pasos por su cuenta, apoyado en un modelo de lenguaje) que ejecuta los pasos 1 y 2, con las mismas fuentes y los mismos controles. Ahí aparece una pregunta nueva, la de cuánta autonomía darle y cómo auditar lo que hizo, que el curso <a href="https://aaramirez.github.io/plataforma-agentica-empresarial/" target="_blank" rel="noopener">«Plataforma agéntica empresarial»</a> desarrolla a fondo (por ejemplo, en <a href="https://aaramirez.github.io/plataforma-agentica-empresarial/15-autonomia-y-agentops.html" target="_blank" rel="noopener">autonomía y AgentOps</a>; <b>AgentOps</b> es la práctica de operar, vigilar y auditar a los agentes, como el DevOps lo hace con el software). Para este curso basta con la regla: <b>cuanta más autonomía, más registro y más verificación</b>.</p><p>Los datos que se le dan al asistente también son un asunto de gobierno: el curso <a href="https://aaramirez.github.io/ciclo-de-vida-del-dato/" target="_blank" rel="noopener">«Ciclo de vida y gobierno del dato»</a> explica qué datos se pueden usar con IA y bajo qué reglas. En Alimentos Ejemplo, <b>Gabriela Ferreyra</b> fijó una lista corta: solo documentos públicos y datos ya publicados; nada de clientes, márgenes ni el borrador del plan; y la ficha de registro como condición para que un resultado entre al plan.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Resume el plan nacional de desarrollo de tu país y verifica tres puntos</h3></div><p>Usa el asistente de IA gratuito que ya tengas (el que sea) y <b>solo documentos públicos</b>: no pegues nada de tu empresa. Busca el plan nacional de desarrollo de tu país, o su documento de estrategia más reciente, en el sitio de planeación del gobierno o en el <a href="https://observatorioplanificacion.cepal.org/es" target="_blank" rel="noopener">Observatorio Regional de Planificación para el Desarrollo de la CEPAL</a>.</p><ol class="steps"><li><span>Adjunta el documento o pega el capítulo que te interese, y envía este pedido, adaptando lo que va entre paréntesis:</span></li></ol><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">Resume este plan nacional de desarrollo (nombre del documento) en diez puntos sobre economía, comercio y alimentos. Para cada punto escribe la página y una cita textual de una línea. Si el documento no dice algo, escribe "no lo dice". No agregues información que no esté en el texto.</span></code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div><ol class="steps" start="2" style="counter-reset:st 1"><li><span>Elige tres de los diez puntos, uno con una cifra, uno con una meta y uno con una fecha. Ábrelos en el documento original, en la página que el asistente indicó.</span></li><li><span>Marca cada punto como «correcto», «alterado» (cambió la cifra, la meta o la fecha), «suavizado» (se perdió un matiz) o «inventado» (el documento no lo dice).</span></li><li><span>Vuelve a escribir el pedido para corregir lo que falló y compara el resultado.</span></li></ol><p><b>Qué observar:</b> cuáles cifras o metas el resumen inventó, omitió o suavizó, y si la página que citó era la correcta. Es normal que alguna página no coincida o que una meta salga redondeada. Fíjate también en qué cambió cuando pediste la cita textual y la respuesta «no lo dice»: suelen disminuir las invenciones, pero no desaparecen. El resultado depende del asistente y de la versión, así que el tuyo puede ser distinto al de otra persona.</p></div><div class="quiz"><h3>Pruébate</h3><details><summary>¿Qué se delega en un asistente de IA y qué no?</summary><p>Se delega con verificación la lectura, el resumen, la clasificación y los borradores. No se delega la apuesta estratégica, aceptar el riesgo, verificar las cifras clave ni compartir datos confidenciales.</p></details><details><summary>¿Qué es el escaneo del entorno (<i>horizon scanning</i>)?</summary><p>Buscar de forma sistemática señales de cambio antes de que sean noticia grande y decidir cuáles importan para el plan.</p></details><details><summary>¿Por qué un buen pedido de resumen pide página y cita textual?</summary><p>Porque obliga a que cada punto tenga respaldo que una persona pueda abrir y comprobar, y reduce las invenciones.</p></details><details><summary>¿Qué muestra una simulación de Monte Carlo que no muestra un presupuesto de un solo número?</summary><p>La distribución de los resultados posibles: un rango de EBITDA y la probabilidad de no llegar a una meta, en lugar de un único año posible.</p></details><details><summary>¿Por qué 5.000 sorteos no garantizan una respuesta precisa?</summary><p>Porque reducen el ruido del cálculo, pero la respuesta depende de los supuestos y de qué tan bien se conoce la dispersión, y con pocos datos eso se conoce mal.</p></details><details><summary>¿Qué debe tener el registro de un uso de IA en el plan?</summary><p>El pedido, el modelo y la fecha, las fuentes, lo que se verificó y quién lo verificó.</p></details></div><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es la <b>temperatura</b> de un modelo de lenguaje y por qué dos respuestas a la misma pregunta pueden ser distintas?<small>Pista: busca «temperatura modelo de lenguaje qué es».</small></li><li>¿Qué es la <b>generación aumentada por recuperación</b> (RAG, <i>retrieval-augmented generation</i>) y cómo ayuda a que un asistente cite documentos de la empresa?<small>Pista: busca «RAG retrieval augmented generation qué es».</small></li><li>¿Qué es una <b>distribución normal</b> y qué significa decir que una variable tiene una «desviación típica» de 10 %?<small>Pista: busca «desviación estándar explicada».</small></li><li>¿Qué es una <b>cola gruesa</b> (<i>fat tail</i>) y por qué importa para las devaluaciones?<small>Pista: busca «fat tails eventos extremos».</small></li><li>¿Qué es la <b>correlación</b> entre dos variables y por qué en la simulación se mueven juntas la devaluación y la inflación?<small>Pista: busca «correlación qué es ejemplo».</small></li></ol></div><div class="vids"><span>Para saber más</span><a class="vid" href="https://otexts.com/fpp3/" target="_blank" rel="noopener">Hyndman y Athanasopoulos, <i>Forecasting: Principles and Practice</i> (libro abierto) <small>libro (inglés)</small></a><a class="vid" href="https://arxiv.org/abs/2403.07815" target="_blank" rel="noopener">Ansari y otros, «Chronos: Learning the Language of Time Series» <small>artículo (inglés)</small></a><a class="vid" href="https://users.ssc.wisc.edu/~behansen/390/MeeseRogoff.pdf" target="_blank" rel="noopener">Meese y Rogoff, «Empirical Exchange Rate Models of the Seventies» (1983) <small>artículo (inglés)</small></a><a class="vid" href="https://es.wikipedia.org/wiki/M%C3%A9todo_de_Montecarlo" target="_blank" rel="noopener">Metropolis y Ulam, «The Monte Carlo Method» (1949): historia del método en Wikipedia <small>lectura</small></a><a class="vid" href="https://arxiv.org/abs/2202.03629" target="_blank" rel="noopener">Ji y otros, «Survey of Hallucination in Natural Language Generation» <small>artículo (inglés)</small></a><a class="vid" href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST, marco de gestión de riesgos de la IA <small>referencia (inglés)</small></a><a class="vid" href="https://observatorioplanificacion.cepal.org/es" target="_blank" rel="noopener">Observatorio Regional de Planificación para el Desarrollo, CEPAL <small>datos</small></a><a class="vid" href="https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts" target="_blank" rel="noopener">Futures toolkit for policy-makers and analysts (Oficina de Ciencia del gobierno del Reino Unido) <small>guía (inglés)</small></a></div><div class="prose"><p>La idea clave: <b>La IA acelera la lectura del entorno y la imaginación de escenarios, pero la decisión de qué apostar y la responsabilidad de verificar siguen siendo de las personas.</b></p></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function(){
+  const R=document.querySelector('[id="16-lab-1"]');
+  const q=s=>R.querySelector(s);
+  const EJ=[
+    'El Congreso aprueba la ley de etiquetado frontal con sellos de advertencia para julio de 2028',
+    'El banco central sube la tasa y el dólar cierra al alza por tercera semana',
+    'Una sequía reduce la cosecha de trigo y presiona el precio de la harina',
+    'Los hogares compran más marcas propias de los supermercados por la inflación',
+    'Una cadena de supermercados lanza una plataforma digital de pedidos en línea para tiendas de barrio',
+    'El gobierno anuncia una rebaja de aranceles a la harina importada',
+    'Crece el interés de los consumidores por productos con menos azúcar y sodio',
+    'Un candidato presidencial propone un impuesto a las bebidas azucaradas',
+    'La nueva norma ambiental exige reducir el plástico en los empaques',
+    'Las exportaciones al país vecino crecen tras el acuerdo comercial'
+  ];
+  const F=[
+    {k:'P',n:'Político',w:['elecci','gobierno','president','congreso','ministr','partido','candidat','gabinete','coalici','senado','alcald']},
+    {k:'E',n:'Económico',w:['inflaci','tipo de cambio','dolar','devalu','tasa','arancel','exporta','importa','precio','salario','banco central','pib','crecimiento','deuda','credito','consumo','acuerdo comercial','marcas propias']},
+    {k:'S',n:'Social',w:['consumidor','salud','obesidad','hogares','empleo','pobreza','migra','habitos','jovenes','pensiones','azucar','sodio','clase media']},
+    {k:'T',n:'Tecnológico',w:['inteligencia artificial','digital','plataforma','automatiz','comercio electronico','en linea','app ','robot','software','ciberseguridad','datos']},
+    {k:'A',n:'Ecológico',w:['sequia','clima','lluvia','cosecha','agua','emisiones','plastico','sostenib','reciclaj','ambiental','inundaci']},
+    {k:'L',n:'Legal',w:['ley','norma','reglamento','etiquetado','decreto','sancion','multa','tribunal','regulaci','sellos','impuesto','tributari']}
+  ];
+  const norm=s=>s.toLowerCase().replace(/[áàä]/g,'a').replace(/[éèë]/g,'e').replace(/[íìï]/g,'i').replace(/[óòö]/g,'o').replace(/[úùü]/g,'u').replace(/ñ/g,'n');
+  const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  function analizar(t,u){
+    const nt=norm(t);const pun=[],hits=[];
+    F.forEach((f,fi)=>{
+      let c=0;const vistos=[];
+      f.w.forEach(p=>{
+        if(p.endsWith(' ')&&f.w.includes(p.trim()))return;
+        let i=nt.indexOf(p);
+        while(i>=0){
+          const ini=i;let fin=i+p.trim().length;while(fin<nt.length&&/[a-z0-9]/.test(nt[fin]))fin++;
+          // palabras cortas (ley, app, pib, tasa) deben empezar una palabra
+          const antes=ini===0||!/[a-z0-9]/.test(nt[ini-1]);
+          if(antes&&!vistos.some(v=>ini<v[1]&&fin>v[0])){vistos.push([ini,fin]);c++;}
+          i=nt.indexOf(p,i+1);
+        }
+      });
+      pun.push(c);hits.push(vistos);
+    });
+    const mx=Math.max.apply(null,pun);
+    const fs=[];
+    if(mx>0){pun.forEach((c,i)=>{if(c===mx||c>=mx*u/100)fs.push(i);});}
+    return {pun,hits,fs,mx};
+  }
+  function resaltar(t,hits){
+    const m=[];hits.forEach(h=>h.forEach(x=>m.push(x)));
+    m.sort((a,b)=>a[0]-b[0]);
+    let out='',pos=0;
+    m.forEach(x=>{if(x[0]<pos)return;out+=esc(t.slice(pos,x[0]))+'<mark>'+esc(t.slice(x[0],x[1]))+'</mark>';pos=x[1];});
+    return out+esc(t.slice(pos));
+  }
+  function pintar(){
+    const u=+q('#pe16l1-su').value;
+    q('#pe16l1-vu').textContent=u+' %';
+    const ls=q('#pe16l1-ta').value.split('\n').map(s=>s.trim()).filter(Boolean).slice(0,12);
+    const cnt=[0,0,0,0,0,0];let dos=0,nada=0;
+    q('#pe16l1-lista').innerHTML=ls.map((t,i)=>{
+      const a=analizar(t,u);
+      let ch;
+      if(!a.fs.length){nada++;ch='<span class="ninguno">Sin factor: el diccionario no lo reconoce</span>';}
+      else{
+        a.fs.forEach(f=>cnt[f]++);
+        if(a.fs.length>1)dos++;
+        ch=a.fs.map(f=>'<span'+(a.fs.length>1?' class="dos"':'')+'>'+F[f].k+' · '+F[f].n+' ('+a.pun[f]+')</span>').join('');
+      }
+      return '<div class="pe16l1-n"><p>'+(i+1)+'. '+resaltar(t,a.hits)+'</p><div class="pe16l1-ch">'+ch+'</div></div>';
+    }).join('')||'<div class="pe16l1-n"><p>Escribe al menos un titular.</p></div>';
+    const mx=Math.max(1,Math.max.apply(null,cnt));
+    q('#pe16l1-bars').innerHTML=F.map((f,i)=>'<div class="pe16l1-b"><span>'+f.k+' · '+f.n+'</span><i style="width:'+(cnt[i]/mx*100)+'%;min-width:'+(cnt[i]?4:0)+'px"></i><b>'+cnt[i]+'</b></div>').join('');
+    let m;
+    if(!ls.length)m='Escribe o pega titulares para clasificarlos.';
+    else{
+      const top=cnt.indexOf(Math.max.apply(null,cnt));
+      m='De '+ls.length+' titulares, '+dos+' caen en dos o más factores y '+nada+' en ninguno. ';
+      m+=cnt[top]?'El factor con más noticias es «'+F[top].n+'». ':'';
+      m+=dos?'Una noticia suele tocar varios factores a la vez (la ley de etiquetado es legal, pero también política y social): por eso la clasificación sirve para ordenar la lectura, no para archivar cada noticia en un solo cajón. ':'';
+      m+=u>=90?'Con el umbral tan alto, solo empates exactos cuentan como doble. ':'';
+      m+='Mira las palabras resaltadas: el clasificador no entiende, solo busca palabras, y por eso se equivoca cuando una palabra cambia de sentido. Un modelo de lenguaje lee el contexto, pero también se equivoca, y hay que revisar.';
+    }
+    q('#pe16l1-out').innerHTML='<span>'+m+'</span>';
+  }
+  q('#pe16l1-ta').addEventListener('input',pintar);
+  q('#pe16l1-su').addEventListener('input',pintar);
+  q('#pe16l1-ej').addEventListener('click',()=>{q('#pe16l1-ta').value=EJ.join('\n');pintar();});
+  q('#pe16l1-ta').value=EJ.join('\n');
+  pintar();
+})();
+</script>
+<script>
+(function(){
+  const R=document.querySelector('[id="16-lab-2"]');
+  const q=s=>R.querySelector(s);
+  const N=5000;
+  function m32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  const rnd=m32(2027);
+  function gauss(){let u=0;while(u===0)u=rnd();const v=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);}
+  const Z1=new Float64Array(N),E2=new Float64Array(N),Z3=new Float64Array(N);
+  for(let i=0;i<N;i++){Z1[i]=gauss();E2[i]=gauss();Z3[i]=gauss();}
+  // modelo del presupuesto 2027 (cifras fijas del curso): EBITDA US$ = (ingresos en pesos - costos en pesos) / tipo de cambio - costos en dólares
+  function ebitda(vol,inf,tc){
+    const ing=100000*(1+vol)*(1+inf);
+    const cp=34800*(1+vol)*(1+inf)+29000*(1+inf);
+    const cu=16.2*(1+vol)*1.025;
+    return (ing-cp)/tc-cu;
+  }
+  function correr(sTC,sInf,sVol,rho,mask){
+    const o=new Float64Array(N);
+    for(let i=0;i<N;i++){
+      const z1=Z1[i],z2=rho*z1+Math.sqrt(1-rho*rho)*E2[i],z3=Z3[i];
+      const tc=1050*Math.exp((mask&1?sTC:0)*z1);
+      const inf=Math.max(0,0.07+(mask&2?sInf:0)*z2);
+      const vol=0.03+(mask&4?sVol:0)*z3;
+      o[i]=ebitda(vol,inf,tc);
+    }
+    return o;
+  }
+  const qt=(a,p)=>{const s=Float64Array.from(a).sort();return s[Math.min(N-1,Math.floor(p*N))];};
+  const sd=a=>{let m=0;for(let i=0;i<N;i++)m+=a[i];m/=N;let v=0;for(let i=0;i<N;i++)v+=(a[i]-m)*(a[i]-m);return Math.sqrt(v/N);};
+  const pm=(a,t)=>{let c=0;for(let i=0;i<N;i++)if(a[i]<t)c++;return c/N;};
+  const nf=(n,d)=>n.toFixed(d).replace('.',',');
+  function lee(){
+    return {tc:+q('#pe16l2-s0').value/100,inf:+q('#pe16l2-s1').value/100,vol:+q('#pe16l2-s2').value/100,rho:+q('#pe16l2-s3').value/100,meta:+q('#pe16l2-s4').value};
+  }
+  function pintar(){
+    const p=lee();
+    q('#pe16l2-v0').textContent='±'+nf(p.tc*100,0)+' %';
+    q('#pe16l2-v1').textContent='±'+nf(p.inf*100,1)+' pp';
+    q('#pe16l2-v2').textContent='±'+nf(p.vol*100,1)+' pp';
+    q('#pe16l2-v3').textContent=nf(p.rho*100,0)+' %';
+    q('#pe16l2-v4').textContent='US$ '+nf(p.meta,1)+' M';
+    const d=correr(p.tc,p.inf,p.vol,p.rho,7);
+    const p10=qt(d,.1),p50=qt(d,.5),p90=qt(d,.9),pf=pm(d,p.meta);
+    // histograma de 0 a 40 en pasos de 1; lo que cae fuera se suma al borde
+    const B=new Array(40).fill(0);
+    for(let i=0;i<N;i++){let b=Math.floor(d[i]);if(b<0)b=0;if(b>39)b=39;B[b]++;}
+    const mx=Math.max.apply(null,B);
+    const X0=24,Y0=190,W=300,H=140,bw=W/40;
+    const px=v=>X0+Math.max(0,Math.min(40,v))*bw;
+    let s='';
+    for(let i=0;i<40;i++){
+      const h=B[i]/mx*H;
+      s+='<rect x="'+(X0+i*bw+0.5).toFixed(1)+'" y="'+(Y0-h).toFixed(1)+'" width="'+(bw-1).toFixed(1)+'" height="'+Math.max(h,0).toFixed(1)+'" style="fill:'+((i+1)<=p.meta?'var(--warm)':'var(--accent)')+';opacity:.85"/>';
+    }
+    s+='<line x1="'+X0+'" y1="'+Y0+'" x2="'+(X0+W)+'" y2="'+Y0+'" style="stroke:var(--muted)"/>';
+    [0,10,20,30,40].forEach(v=>{s+='<text x="'+px(v)+'" y="'+(Y0+15)+'" text-anchor="middle" style="font-size:11px;fill:var(--muted)">'+v+'</text>';});
+    s+='<text x="'+(X0+W/2)+'" y="'+(Y0+34)+'" text-anchor="middle" style="font-size:11px;fill:var(--muted)">EBITDA 2027, US$ millones</text>';
+    s+='<line x1="'+px(p.meta)+'" y1="28" x2="'+px(p.meta)+'" y2="'+Y0+'" style="stroke:var(--ink);stroke-width:1.8;stroke-dasharray:5 4"/>';
+    const anc=p.meta>22?'end':'start',dx=p.meta>22?-4:4;
+    s+='<text x="'+(px(p.meta)+dx)+'" y="22" text-anchor="'+anc+'" style="font-size:11px;font-weight:700;fill:var(--ink)">Meta '+nf(p.meta,1)+'</text>';
+    s+='<line x1="'+px(21.78)+'" y1="44" x2="'+px(21.78)+'" y2="'+Y0+'" style="stroke:var(--good);stroke-width:1.6"/>';
+    const anc2=px(21.78)>=px(p.meta)&&Math.abs(px(21.78)-px(p.meta))<60?'start':'end';
+    s+='<text x="'+(px(21.78)+(anc2==='start'?4:-4))+'" y="40" text-anchor="'+anc2+'" style="font-size:11px;font-weight:700;fill:var(--good)">Base 21,78</text>';
+    q('#pe16l2-g').innerHTML=s;
+    q('#pe16l2-kp').innerHTML=
+      '<div><span>Mediana</span><b>'+nf(p50,1)+' M</b></div>'+
+      '<div><span>Rango del 80 % de los años</span><b>'+nf(p10,1)+' a '+nf(p90,1)+'</b></div>'+
+      '<div class="w"><span>No cumplir la meta</span><b>'+nf(pf*100,0)+' %</b></div>';
+    const nom=['Tipo de cambio','Inflación','Volumen'],ds=[1,2,4].map(m=>sd(correr(p.tc,p.inf,p.vol,p.rho,m)));
+    const mxd=Math.max(0.01,Math.max.apply(null,ds));
+    q('#pe16l2-pb').innerHTML=ds.map((v,i)=>'<div class="pe16l2-b"><span>'+nom[i]+'</span><i style="width:'+(v/mxd*100)+'%;min-width:'+(v>0?3:0)+'px"></i><b>'+nf(v,2)+'</b></div>').join('');
+    const lo=pm(correr(p.tc*.7,p.inf*.7,p.vol*.7,p.rho,7),p.meta),hi=pm(correr(p.tc*1.3,p.inf*1.3,p.vol*1.3,p.rho,7),p.meta);
+    let m;
+    if(p.tc===0&&p.inf===0&&p.vol===0)m='Sin incertidumbre todos los años son iguales al caso base: EBITDA US$ 21,78 M, '+(p.meta>21.78?'por debajo de la meta que elegiste.':'por encima de la meta que elegiste.')+' Un presupuesto de un solo número es esto: un año posible tratado como si fuera el único.';
+    else{
+      m='En 5.000 años posibles, el EBITDA de 2027 tiene una mediana de US$ '+nf(p50,1)+' M y el 80 % de los años cae entre '+nf(p10,1)+' y '+nf(p90,1)+' M. La probabilidad de quedar por debajo de la meta de US$ '+nf(p.meta,1)+' M es '+nf(pf*100,0)+' %. ';
+      m+='La mayor parte de la dispersión viene de «'+nom[ds.indexOf(Math.max.apply(null,ds))]+'». ';
+      m+='Cuidado con la falsa precisión: si la incertidumbre fuera 30 % menor la probabilidad sería '+nf(lo*100,0)+' % y si fuera 30 % mayor, '+nf(hi*100,0)+' %. Con pocos datos no se sabe cuál es la dispersión real, así que el número exacto importa menos que el orden de magnitud. ';
+      if(p.rho>=0.7)m+='Con devaluación e inflación muy juntas, parte de la caída por el dólar se compensa porque la empresa sube sus precios con la inflación (supuesto del modelo: traspaso completo).';
+    }
+    q('#pe16l2-out').innerHTML='<span>'+m+'</span>';
+  }
+  ['s0','s1','s2','s3','s4'].forEach(k=>q('#pe16l2-'+k).addEventListener('input',pintar));
+  q('#pe16l2-ca').addEventListener('click',()=>{q('#pe16l2-s0').value=0;q('#pe16l2-s1').value=0;q('#pe16l2-s2').value=0;pintar();});
+  q('#pe16l2-re').addEventListener('click',()=>{q('#pe16l2-s0').value=10;q('#pe16l2-s1').value=2.5;q('#pe16l2-s2').value=3;q('#pe16l2-s3').value=50;q('#pe16l2-s4').value=20;pintar();});
+  pintar();
+})();
+</script>
+<script>
+(function(){
+  const R=document.querySelector('[id="16-lab-3"]');
+  const q=s=>R.querySelector(s);
+  // ok: true si el informe respalda la afirmación; par: párrafo que cita (0 = no cita nada)
+  const A=[
+    {t:'La economía creció 2,1 % en el tercer trimestre de 2026.',par:1,ok:true,w:'Respaldada: el párrafo 1 dice lo mismo.'},
+    {t:'La inflación anual cerró septiembre en 4,8 %, dentro del rango meta del banco central.',par:2,ok:false,w:'Cifra cambiada: el informe dice 8,4 %, por encima del rango meta.'},
+    {t:'El banco central mantuvo su tasa de política en 9,0 %.',par:3,ok:true,w:'Respaldada: el párrafo 3 dice lo mismo.'},
+    {t:'El banco central anunció que recortará la tasa antes de que termine 2026.',par:3,ok:false,w:'Cita falsa: el párrafo 3 dice que no prevé recortes antes de 2027.'},
+    {t:'El peso se depreció 6,0 % frente al dólar entre enero y septiembre.',par:4,ok:true,w:'Respaldada: el párrafo 4 dice lo mismo.'},
+    {t:'Las reservas internacionales cubren un año de importaciones.',par:0,ok:false,w:'Sin fuente y exagerada: no cita nada y el informe dice cinco meses (párrafo 4).'},
+    {t:'El 54 % de los ocupados trabaja en el sector informal.',par:5,ok:true,w:'Respaldada: el párrafo 5 dice lo mismo.'},
+    {t:'Los expertos consultados coinciden en que el crecimiento de 2027 será de 3 %.',par:6,ok:false,w:'Inventada: el párrafo 6 prevé entre 1,8 % y 2,4 % y no menciona expertos.'},
+    {t:'El consumo de los hogares fue el componente que más aportó al crecimiento.',par:1,ok:true,w:'Respaldada: el párrafo 1 dice lo mismo.'}
+  ];
+  let mar=A.map(()=>null),rev=false,ver=null;
+  const nf=n=>String(Math.round(n));
+  function pintar(){
+    q('#pe16l3-lista').innerHTML=A.map((a,i)=>{
+      const m=mar[i];
+      let cls='pe16l3-a',fb='';
+      if(rev){
+        const acierto=(m==='si')===a.ok&&m!==null;
+        cls+=acierto?' bien':' mal';
+        fb='<p class="pe16l3-fb '+(acierto?'bien':'mal')+'">'+(m===null?'No la marcaste. ':acierto?'Acertaste. ':'Fallaste. ')+a.w+'</p>';
+      }
+      return '<div class="'+cls+'"><p>'+(i+1)+'. '+a.t+(a.par?' <b>[párr. '+a.par+']</b>':' <b>[sin cita]</b>')+'</p>'+
+        '<div class="pe16l3-bt"><button type="button" data-v="'+i+'" aria-pressed="'+(ver===i)+'">'+(a.par?'Ver el párrafo '+a.par:'Ver qué cita')+'</button>'+
+        '<button type="button" data-m="'+i+'" data-r="si" aria-pressed="'+(m==='si')+'">Respaldada</button>'+
+        '<button type="button" data-m="'+i+'" data-r="no" aria-pressed="'+(m==='no')+'">Sin fuente</button></div>'+fb+'</div>';
+    }).join('');
+    for(let k=1;k<=6;k++)q('#pe16l3-p'+k).classList.toggle('on',ver!==null&&A[ver].par===k);
+    const hechas=mar.filter(x=>x!==null).length,si=mar.filter(x=>x==='si').length;
+    q('#pe16l3-c1').textContent=hechas?nf(si/hechas*100)+' %':'—';
+    q('#pe16l3-c1t').textContent=hechas?'tu puntaje: de lo que marcaste, lo que das por respaldado':'tu puntaje: marca las afirmaciones';
+    let m;
+    if(!rev){
+      m=(ver!==null&&A[ver].par===0?'Esta afirmación no cita ninguna fuente: nadie puede comprobarla en el informe. ':'')+'Marcadas '+hechas+' de '+A.length+'. Toca «Ver el párrafo» para resaltar la fuente y compara palabra por palabra y cifra por cifra. Una afirmación es respaldada solo si el pasaje dice lo mismo; que cite un párrafo no basta, porque la cita también puede ser falsa.';
+    }else{
+      const real=A.filter(a=>a.ok).length;
+      const ac=A.filter((a,i)=>mar[i]!==null&&(mar[i]==='si')===a.ok).length;
+      m='Acertaste '+ac+' de '+A.length+'. El puntaje de confianza real del resumen es '+nf(real/A.length*100)+' % ('+real+' de '+A.length+' afirmaciones respaldadas), muy lejos del 94 % que decía el asistente: el asistente no mide su propia confianza, así que ese número no sirve como prueba. ';
+      m+=ac===A.length?'Lo verificaste todo; en trabajo real, así se revisa antes de citar una cifra en el plan.':'Las que fallaron muestran tres defectos típicos: la cifra cambiada, la cita que no dice lo que se afirma y la afirmación que nadie escribió. Ninguno se ve sin abrir la fuente.';
+    }
+    q('#pe16l3-out').innerHTML='<span>'+m+'</span>';
+  }
+  R.addEventListener('click',e=>{
+    const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.v!==undefined){const i=+b.dataset.v;ver=(ver===i)?null:i;pintar();return;}
+    if(b.dataset.m!==undefined&&!rev){const i=+b.dataset.m;mar[i]=(mar[i]===b.dataset.r)?null:b.dataset.r;pintar();}
+  });
+  q('#pe16l3-rev').addEventListener('click',()=>{rev=true;pintar();});
+  q('#pe16l3-rst').addEventListener('click',()=>{mar=A.map(()=>null);rev=false;ver=null;pintar();});
+  pintar();
+})();
+</script>
+</body>
+</html>
